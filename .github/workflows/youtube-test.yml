@@ -1,0 +1,14 @@
+name: 0 test YouTube public upload (one approved clip)
+on:
+  workflow_dispatch:
+    inputs:
+      clip: {description: "clip number in today's batch", required: true, default: "3"}
+permissions:
+  contents: write
+jobs:
+  test:
+    uses: ./.github/workflows/_run.yml
+    with:
+      command: youtube-public-test
+      date: ${{ inputs.clip }}
+    secrets: inherit

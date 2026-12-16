@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "rows": [
+    {
+      "platform": "youtube",
+      "clip": "B20261216-650C-1",
+      "mech": "bistable",
+      "hook": "Which way is it spinning? Toward you, or away?",
+      "metrics": "unavailable"
+    },
+    {
+      "platform": "youtube",
+      "clip": "B20261216-650C-2",
+      "mech": "oddone",
+      "hook": "One of these is different. Find it.",
+      "metrics": "unavailable"
+    },
+    {
+      "platform": "youtube",
+      "clip": "B20261216-650C-3",
+      "mech": "afterimage",
+      "hook": "Stare at the orange dot. Don't look away.",
+      "metrics": "unavailable"
+    }
+  ],
+  "monetization": {
+    "youtube": "unavailable via API - check YouTube Studio > Earn",
+    "facebook": "unavailable via API - check Meta Business Suite > Monetization"
+  }
+}

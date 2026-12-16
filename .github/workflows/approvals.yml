@@ -1,0 +1,14 @@
+name: 3 read approvals + schedule posts
+on:
+  schedule:
+    - cron: "0,30 4-10 * * *"          # every 30 min, 11:00-17:30 Bangkok (kept low: each run bills 1 Actions minute)
+    - cron: "0 11 * * *"               # 18:00 Bangkok (last chance for the 18:30 slot)
+    - cron: "30 11 * * *"              # 18:30 Bangkok (late approvals still in time for 18:55 and 19:19)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  approvals:
+    uses: ./.github/workflows/_run.yml
+    with: {command: approvals}
+    secrets: inherit

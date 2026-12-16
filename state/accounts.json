@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-16T08:24:05Z",
+  "dry_run": true,
+  "youtube_mode": "dry-run",
+  "facebook_mode": "dry-run",
+  "google_mail": true,
+  "mailbox": "k***@gmail.com",
+  "youtube_channel": {
+    "id": "UC24XaciLhDqxm-OeNIDmGQw",
+    "title": "Play With Your Brain",
+    "handle": "@playwithyourbrain",
+    "url": "https://www.youtube.com/channel/UC24XaciLhDqxm-OeNIDmGQw"
+  },
+  "facebook_page": {
+    "id": "1500640076469706",
+    "name": "Play With Your Brain",
+    "link": "https://www.facebook.com/1500640076469706",
+    "username": "PlayWithYourBrain",
+    "fan_count": 0
+  },
+  "facebook_token": {
+    "checked": true,
+    "is_valid": true,
+    "type": "PAGE",
+    "expires_at": 0,
+    "data_access_expires_at": 1805184762,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ]
+  },
+  "problems": []
+}

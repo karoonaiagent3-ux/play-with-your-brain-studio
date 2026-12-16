@@ -1,0 +1,15 @@
+name: 2 send approval email (11:00 Bangkok)
+on:
+  schedule: [{cron: "0 4 * * *"}]      # 04:00 UTC = 11:00 Asia/Bangkok (GitHub may start a few minutes late)
+  workflow_dispatch:
+    inputs:
+      resend: {description: "send today's request again (only if nobody has replied yet)", type: boolean, default: false}
+permissions:
+  contents: write
+jobs:
+  email:
+    uses: ./.github/workflows/_run.yml
+    with:
+      command: send-approval
+      resend: ${{ inputs.resend == true }}
+    secrets: inherit

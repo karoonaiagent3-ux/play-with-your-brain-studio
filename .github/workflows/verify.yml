@@ -1,0 +1,21 @@
+name: 4 verify posts + cleanup + analytics
+on:
+  schedule:
+    - cron: "34 11 * * *"              # 18:34 Bangkok (right after slot 1: confirm, make YouTube public if publishAt lagged)
+    - cron: "59 11 * * *"              # 18:59 Bangkok (right after slot 2)
+    - cron: "25 12 * * *"              # 19:25 Bangkok (right after slot 3)
+    - cron: "0 20 * * *"               # 03:00 Bangkok (retention sweep)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    uses: ./.github/workflows/_run.yml
+    with: {command: verify}
+    secrets: inherit
+  analytics:
+    needs: verify
+    if: github.event.schedule == '0 20 * * *' || github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/_run.yml
+    with: {command: analytics}
+    secrets: inherit

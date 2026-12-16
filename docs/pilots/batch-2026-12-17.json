@@ -1,0 +1,611 @@
+{
+  "batch_id": "B20261217-6CB5",
+  "date": "2026-12-17",
+  "weekday": 3,
+  "status": "EMAIL_SENT",
+  "produced_at": "2026-12-16T05:43:26Z",
+  "dry_run": true,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261217-6CB5-1",
+      "mech": "adaptation",
+      "family": "Motion aftereffect",
+      "structure": {
+        "mech": "adaptation",
+        "pattern": "waterfall",
+        "dir": "b",
+        "test": "frozen"
+      },
+      "fingerprint": "2b46772c11dd46d1",
+      "solution": "The still picture seems to drift upward",
+      "observe": "keep eyes on the dot, then look at the still image",
+      "hook": "Keep your eyes on the orange dot.",
+      "reveal": "Nothing is moving. But it seems to drift upward.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Stop. Now look. Is it still falling?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Nothing is moving. But it seems to *drift upward*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.88,
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 2.88,
+          "end": 10.42,
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.42,
+          "end": 18.67,
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 18.67,
+          "end": 25.16,
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 25.16,
+          "end": 30.94,
+          "say": "Stop. Now look. Is it still falling?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 30.94,
+          "end": 34.72,
+          "say": "Nothing is moving. But it seems to *drift upward*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.72,
+          "end": 41.59,
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.59,
+          "end": 45.0,
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Watch the dot. Then watch the still image move",
+        "yt_description": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "motion aftereffect",
+          "waterfall illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "147d7891a77cf5df",
+      "sha256": "907801f6569545a5169c166e4a451e779a4be8ab3711e7fc44232f5c97904eef",
+      "size_mb": 6.9,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 6.9
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.77,
+          "loop_seam_audio_jump": {
+            "abs": 0.0095,
+            "vs_p99_9_step": 0.05
+          },
+          "image_hash": "1001000011110000111100001110100011100000111100000110100010100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "69d93fb88e45",
+      "preview_link": "file:///home/claude/pwyb/work/dryrun/drive/69d93fb88e45.mp4",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-17T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261217-6CB5-2",
+      "mech": "hidden",
+      "family": "Figure-ground",
+      "structure": {
+        "mech": "hidden",
+        "subtype": "hidden",
+        "symbol": "A",
+        "cue": "density",
+        "texture": "dots"
+      },
+      "fingerprint": "445ea8d923213746",
+      "solution": "The hidden letter is A",
+      "observe": "find the hidden letter",
+      "hook": "Find the hidden letter. It's right in front of you.",
+      "reveal": "It's the letter A.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Find the hidden *letter*. It's right in front of you.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "say": "Hint. Look for the area where it's more crowded.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "say": "It's the letter *A*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.84,
+          "say": "Find the hidden *letter*. It's right in front of you.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.84,
+          "end": 11.86,
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "start": 11.86,
+          "end": 21.09,
+          "say": "Hint. Look for the area where it's more crowded.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 21.09,
+          "end": 28.6,
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 28.6,
+          "end": 33.19,
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "start": 33.19,
+          "end": 35.21,
+          "say": "It's the letter *A*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 35.21,
+          "end": 41.65,
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Can you find the hidden letter?",
+        "yt_description": "Find the hidden letter and comment it before the reveal. Your brain groups similar or moving pieces into one shape.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "hidden image",
+          "brain test",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Find the hidden letter and comment it before the reveal. Your brain groups similar or moving pieces into one shape. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "af2efb53e5de0949",
+      "sha256": "20254f22d4de110ba3d39281030faecc2950ab3e7768881254de73341ae4b225",
+      "size_mb": 6.9,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 6.9
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.6,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.37,
+          "loop_seam_audio_jump": {
+            "abs": 0.0036,
+            "vs_p99_9_step": 0.02
+          },
+          "image_hash": "1011001011010000010100001011001011101000011000000111000010001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "27808f391590",
+      "preview_link": "file:///home/claude/pwyb/work/dryrun/drive/27808f391590.mp4",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-17T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261217-6CB5-3",
+      "mech": "length",
+      "family": "Perceived length / size",
+      "structure": {
+        "mech": "length",
+        "subtype": "muller_lyer",
+        "answer": "with",
+        "layout": "columns2"
+      },
+      "fingerprint": "fd6a9afe27a5bc01",
+      "solution": "B is longer",
+      "observe": "compare the lines",
+      "hook": "Pick the longer line. A or B?",
+      "reveal": "It really is B. This time, your eyes were right.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Pick the longer line. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the arrow tips.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "It really is *B*. This time, your eyes were right.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The fins work like depth cues. Your brain treats one line like a far corner, and stretches it.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Now replay it. Can you make your eyes see it right?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.97,
+          "say": "Pick the longer line. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 2.97,
+          "end": 10.44,
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.44,
+          "end": 18.78,
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 18.78,
+          "end": 26.28,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 26.28,
+          "end": 28.95,
+          "say": "Now let's take away the arrow tips.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 28.95,
+          "end": 31.35,
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 31.35,
+          "end": 35.11,
+          "say": "It really is *B*. This time, your eyes were right.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.11,
+          "end": 41.39,
+          "say": "The fins work like depth cues. Your brain treats one line like a far corner, and stretches it.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.39,
+          "end": 45.0,
+          "say": "Now replay it. Can you make your eyes see it right?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This line test plays tricks on your eyes",
+        "yt_description": "Which line is longer? Comment your answer before the reveal. The fins work like depth cues. Your brain treats one line like a far corner, and stretches it.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "optical illusion",
+          "brain test",
+          "muller lyer",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which line is longer? Comment your answer before the reveal. The fins work like depth cues. Your brain treats one line like a far corner, and stretches it. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "0d0c70b698eaf589",
+      "sha256": "81d3a07341f6ee51da2cab95405c226f4f6ce347358dccde4a1625028562e226",
+      "size_mb": 2.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.2,
+            "true_peak_dbfs": -1.8
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.35,
+          "loop_seam_audio_jump": {
+            "abs": 0.0166,
+            "vs_p99_9_step": 0.09
+          },
+          "image_hash": "1011000010110010011010010110100011101000011100010110000010001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "dec3305b2ebc",
+      "preview_link": "file:///home/claude/pwyb/work/dryrun/drive/dec3305b2ebc.mp4",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-17T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-17:B20261217-6CB5-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": [],
+  "email": {
+    "id": "fake0001",
+    "thread_id": "thr-fake0001",
+    "rfc_message_id": "<fake0001@pwyb.local>",
+    "batch_id": "B20261217-6CB5",
+    "sent_at": "2026-12-16T05:43:38Z",
+    "sent_ms": 1797399818472,
+    "sent_bkk": "12:43:38",
+    "bot_ids": [
+      "fake0001"
+    ]
+  }
+}

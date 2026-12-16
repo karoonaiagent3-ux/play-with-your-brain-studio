@@ -1,0 +1,9 @@
+{"t": "2026-12-16T05:37:30Z", "bkk": "2026-12-16 12:37:30", "event": "showrunner.plan", "date": "2026-12-17", "batch": "B20261217-6CB5", "order": ["adaptation", "hidden", "length", "oddone", "bistable"]}
+{"t": "2026-12-16T05:40:33Z", "bkk": "2026-12-16 12:40:33", "event": "qc.result", "clip": "B20261217-6CB5-1", "attempt": 1, "mech": "adaptation", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T05:40:33Z", "bkk": "2026-12-16 12:40:33", "event": "clip.ready", "clip": "B20261217-6CB5-1", "mech": "adaptation", "duration": 45.0, "sha": "907801f65695", "drive": true}
+{"t": "2026-12-16T05:41:40Z", "bkk": "2026-12-16 12:41:40", "event": "qc.result", "clip": "B20261217-6CB5-2", "attempt": 1, "mech": "hidden", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T05:41:40Z", "bkk": "2026-12-16 12:41:40", "event": "clip.ready", "clip": "B20261217-6CB5-2", "mech": "hidden", "duration": 45.0, "sha": "20254f22d4de", "drive": true}
+{"t": "2026-12-16T05:43:26Z", "bkk": "2026-12-16 12:43:26", "event": "qc.result", "clip": "B20261217-6CB5-3", "attempt": 1, "mech": "length", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T05:43:26Z", "bkk": "2026-12-16 12:43:26", "event": "clip.ready", "clip": "B20261217-6CB5-3", "mech": "length", "duration": 45.0, "sha": "81d3a07341f6", "drive": true}
+{"t": "2026-12-16T05:43:26Z", "bkk": "2026-12-16 12:43:26", "event": "produce.done", "batch": "B20261217-6CB5", "clips": 3, "wanted": 3}
+{"t": "2026-12-16T05:43:38Z", "bkk": "2026-12-16 12:43:38", "event": "approval.sent", "batch": "B20261217-6CB5", "to": "k***@gmail.com", "minutes_after_1100": 103.6, "clips": 3, "real_mail": false}

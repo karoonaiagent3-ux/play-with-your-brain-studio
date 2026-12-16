@@ -1,0 +1,11 @@
+name: 0 check accounts and tokens
+on:
+  schedule: [{cron: "0 1 * * *"}]      # daily 08:00 Bangkok: token health check
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  accounts:
+    uses: ./.github/workflows/_run.yml
+    with: {command: verify-accounts}
+    secrets: inherit

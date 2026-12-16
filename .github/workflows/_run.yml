@@ -1,0 +1,69 @@
+# Reusable job: every scheduled workflow calls this with one command.
+name: run
+on:
+  workflow_call:
+    inputs:
+      command: {type: string, required: true}
+      heavy: {type: boolean, default: false}   # needs ffmpeg/TTS/rendering
+      date: {type: string, default: ""}
+      asap: {type: boolean, default: false}    # one-off test batch: post ~30 min after approval
+      resend: {type: boolean, default: false}  # send the approval email again
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: pwyb-state        # lock: one job at a time touches the shared state
+      cancel-in-progress: false
+    env:
+      TZ: Asia/Bangkok
+      ASAP: ${{ inputs.asap }}
+      RESEND: ${{ inputs.resend }}
+      DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+      ENABLE_YOUTUBE: ${{ vars.ENABLE_YOUTUBE || 'false' }}
+      ENABLE_FACEBOOK: ${{ vars.ENABLE_FACEBOOK || 'false' }}
+      APPROVER_EMAIL: ${{ secrets.APPROVER_EMAIL }}   # optional; otherwise decoded from state/approver.enc
+      YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
+      FACEBOOK_PAGE_ID: ${{ vars.FACEBOOK_PAGE_ID }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+      FACEBOOK_APP_ID: ${{ secrets.FACEBOOK_APP_ID }}
+      FACEBOOK_APP_SECRET: ${{ secrets.FACEBOOK_APP_SECRET }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Install
+        run: |
+          if [ "${{ inputs.heavy }}" = "true" ] || [ "${{ inputs.command }}" = "send-approval" ] || [ "${{ inputs.command }}" = "platform-test" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          fi
+          if [ "${{ inputs.heavy }}" = "true" ]; then pip install -q -r requirements.txt; else pip install -q requests numpy pillow; fi
+      - name: Voice model cache (Kokoro v1.0, Apache-2.0)
+        if: inputs.heavy
+        uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - name: Download voice model if missing
+        if: inputs.heavy
+        run: |
+          mkdir -p models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin $base/voices-v1.0.bin
+      - name: Run ${{ inputs.command }}
+        run: python -m pwyb.cli ${{ inputs.command }} ${{ inputs.date }}
+      - name: Save state and logs
+        if: always()
+        run: |
+          git config user.name "pwyb-bot"
+          git config user.email "pwyb-bot@users.noreply.github.com"
+          git add state logs || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "state: ${{ inputs.command }} $(date +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do (git pull -q --rebase -X theirs || (git rebase --abort; false)) && git push -q && break; sleep $((i*5)); done

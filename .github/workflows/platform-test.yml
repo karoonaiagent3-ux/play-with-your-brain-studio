@@ -1,0 +1,9 @@
+name: 0 test platform permissions (draft/private, then deleted)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  test:
+    uses: ./.github/workflows/_run.yml
+    with: {command: platform-test, heavy: false}
+    secrets: inherit

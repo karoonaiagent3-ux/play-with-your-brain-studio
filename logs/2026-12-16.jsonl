@@ -1,0 +1,29 @@
+{"t": "2026-12-16T07:26:51Z", "bkk": "2026-12-16 14:26:51", "event": "accounts.verified", "problems": [], "yt": "dry-run", "fb": "dry-run"}
+{"t": "2026-12-16T08:24:06Z", "bkk": "2026-12-16 15:24:06", "event": "accounts.verified", "problems": [], "yt": "dry-run", "fb": "dry-run"}
+{"t": "2026-12-16T08:29:10Z", "bkk": "2026-12-16 15:29:10", "event": "platform.test", "facebook_draft_upload": "True", "facebook_deleted": "True", "youtube": "skipped (set ENABLE_YOUTUBE=true after the API audit is approved)"}
+{"t": "2026-12-16T08:31:03Z", "bkk": "2026-12-16 15:31:03", "event": "showrunner.plan", "date": "2026-12-16", "batch": "B20261216-650C", "order": ["bistable", "oddone", "afterimage", "length", "hidden"]}
+{"t": "2026-12-16T08:33:33Z", "bkk": "2026-12-16 15:33:33", "event": "qc.result", "clip": "B20261216-650C-1", "attempt": 1, "mech": "bistable", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T08:33:35Z", "bkk": "2026-12-16 15:33:35", "event": "clip.ready", "clip": "B20261216-650C-1", "mech": "bistable", "duration": 45.0, "sha": "908582b70dd4", "drive": true}
+{"t": "2026-12-16T08:35:25Z", "bkk": "2026-12-16 15:35:25", "event": "qc.result", "clip": "B20261216-650C-2", "attempt": 1, "mech": "oddone", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T08:35:27Z", "bkk": "2026-12-16 15:35:27", "event": "clip.ready", "clip": "B20261216-650C-2", "mech": "oddone", "duration": 45.0, "sha": "a873bd6606fe", "drive": true}
+{"t": "2026-12-16T08:36:37Z", "bkk": "2026-12-16 15:36:37", "event": "qc.result", "clip": "B20261216-650C-3", "attempt": 1, "mech": "afterimage", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-16T08:36:39Z", "bkk": "2026-12-16 15:36:39", "event": "clip.ready", "clip": "B20261216-650C-3", "mech": "afterimage", "duration": 45.0, "sha": "f32e90ead55b", "drive": true}
+{"t": "2026-12-16T08:36:39Z", "bkk": "2026-12-16 15:36:39", "event": "produce.done", "batch": "B20261216-650C", "clips": 3, "wanted": 3}
+{"t": "2026-12-16T08:38:34Z", "bkk": "2026-12-16 15:38:34", "event": "approval.sent", "batch": "B20261216-650C", "to": "k***@gmail.com", "minutes_after_1100": 278.6, "clips": 3, "real_mail": true}
+{"t": "2026-12-16T08:48:01Z", "bkk": "2026-12-16 15:48:01", "event": "reply.ignored", "batch": "B20261216-650C", "msg": "1a27e00e070971be", "reason": "auto-submitted"}
+{"t": "2026-12-16T08:52:23Z", "bkk": "2026-12-16 15:52:23", "event": "approval.resend", "batch": "B20261216-650C"}
+{"t": "2026-12-16T08:52:27Z", "bkk": "2026-12-16 15:52:27", "event": "approval.sent", "batch": "B20261216-650C", "to": "k***@gmail.com", "minutes_after_1100": 292.5, "clips": 3, "real_mail": true}
+{"t": "2026-12-16T08:55:00Z", "bkk": "2026-12-16 15:55:00", "event": "reply.unclear", "batch": "B20261216-650C", "msg": "1a27e0eb5ea9b4a3", "problems": ["no command found"]}
+{"t": "2026-12-16T08:55:00Z", "bkk": "2026-12-16 15:55:00", "event": "alert.sent", "batch": "B20261216-650C", "subject": "ไม่เข้าใจคำตอบอนุมัติ"}
+{"t": "2026-12-16T09:01:01Z", "bkk": "2026-12-16 16:01:01", "event": "reply.unclear", "batch": "B20261216-650C", "msg": "1a27e0eb5ea9b4a3", "problems": ["no command found"], "first_line": "อนุมัติทั้งหมดSent from my iPhone"}
+{"t": "2026-12-16T09:02:37Z", "bkk": "2026-12-16 16:02:37", "event": "reply.applied", "batch": "B20261216-650C", "msg": "1a27e0eb5ea9b4a3", "changes": ["clip 1: APPROVED", "clip 2: APPROVED", "clip 3: APPROVED"], "auth": "provider-verified (DKIM/DMARC)"}
+{"t": "2026-12-16T09:02:39Z", "bkk": "2026-12-16 16:02:39", "event": "facebook.session", "clip": "B20261216-650C-1", "idem": "2026-12-16:B20261216-650C-1:facebook"}
+{"t": "2026-12-16T09:07:03Z", "bkk": "2026-12-16 16:07:03", "event": "post.scheduled", "clip": "B20261216-650C-1", "platform": "facebook", "slot_bkk": "16:07", "remote": "1916582609389819", "mode": "live"}
+{"t": "2026-12-16T09:07:04Z", "bkk": "2026-12-16 16:07:04", "event": "facebook.session", "clip": "B20261216-650C-2", "idem": "2026-12-16:B20261216-650C-2:facebook"}
+{"t": "2026-12-16T09:10:02Z", "bkk": "2026-12-16 16:10:02", "event": "post.scheduled", "clip": "B20261216-650C-2", "platform": "facebook", "slot_bkk": "16:10", "remote": "1069970929459902", "mode": "live"}
+{"t": "2026-12-16T09:10:04Z", "bkk": "2026-12-16 16:10:04", "event": "facebook.session", "clip": "B20261216-650C-3", "idem": "2026-12-16:B20261216-650C-3:facebook"}
+{"t": "2026-12-16T09:10:10Z", "bkk": "2026-12-16 16:10:10", "event": "post.scheduled", "clip": "B20261216-650C-3", "platform": "facebook", "slot_bkk": "16:23", "remote": "2276176089922313", "mode": "live"}
+{"t": "2026-12-16T09:25:11Z", "bkk": "2026-12-16 16:25:11", "event": "youtube.public_test", "clip": "B20261216-650C-3", "video": "lhlLKZsh8Hc", "privacy": "public", "upload": "processed", "rejection": "None", "failure": "None", "processing": "succeeded"}
+{"t": "2026-12-16T09:26:43Z", "bkk": "2026-12-16 16:26:43", "event": "youtube.public_test", "clip": "B20261216-650C-1", "video": "ltCgnjW_tUE", "privacy": "public", "upload": "processed", "rejection": "None", "failure": "None", "processing": "succeeded"}
+{"t": "2026-12-16T09:27:30Z", "bkk": "2026-12-16 16:27:30", "event": "youtube.public_test", "clip": "B20261216-650C-2", "video": "hEn3yyIdRpo", "privacy": "public", "upload": "processed", "note": "state restored from run log after a push conflict"}
+{"t": "2026-12-16T09:31:41Z", "bkk": "2026-12-16 16:31:41", "event": "analytics.done", "rows": 3}
