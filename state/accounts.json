@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-16T08:24:05Z",
-  "dry_run": true,
-  "youtube_mode": "dry-run",
-  "facebook_mode": "dry-run",
+  "checked_at": "2026-12-16T13:35:38Z",
+  "dry_run": false,
+  "youtube_mode": "live",
+  "facebook_mode": "live",
   "google_mail": true,
   "mailbox": "k***@gmail.com",
   "youtube_channel": {
