@@ -27,7 +27,7 @@ def plan_mechanisms(day, registry, rng):
 def build_meta(mech, spec, segs, rng):
     m = mech.meta(spec, rng)
     extra = ""
-    if spec["structure"]["mech"] in ("adaptation", "bistable"):
+    if spec["structure"]["mech"] in ("adaptation", "bistable", "stillmotion"):
         extra = "\nNote: contains steady moving patterns. Look away if it makes you uncomfortable."
     yt_desc = (f"{m['caption']}\n\n{cfg.TAGLINE} New brain puzzles every day on {cfg.BRAND}.\n"
                f"Voiceover: text-to-speech. Graphics and music: original, made for this channel.{extra}\n\n{HASHTAGS}")
