@@ -2,7 +2,7 @@
   "batch_id": "B20261218-82F8",
   "date": "2026-12-18",
   "weekday": 4,
-  "status": "PRODUCED",
+  "status": "DECIDED",
   "produced_at": "2026-12-18T16:28:33Z",
   "dry_run": false,
   "clips": [
@@ -184,7 +184,7 @@
       "preview_link": "https://drive.google.com/file/d/1TxklTleGsLc7_rWgUMGQHBT_ifKZtVGK/view?usp=drivesdk",
       "slot_local": "ราว 30 นาทีหลังอนุมัติ",
       "slot_utc": "2026-12-18T11:30:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
@@ -197,7 +197,10 @@
           "attempts": 0,
           "idem_key": "2026-12-18:B20261218-82F8-1:facebook"
         }
-      }
+      },
+      "approved_sha256": "3236576be7754efaf06718a080e4e4fa95fcd905b3a34c179685aeed439db23c",
+      "approved_meta": "22c71deab904dac2",
+      "approval_msg": "owner-chat-2026-12-18T16:23:13Z"
     },
     {
       "n": 2,
@@ -377,7 +380,7 @@
       "preview_link": "https://drive.google.com/file/d/1deWcNstZOrdUE-Ts-3c1N_nPDw4povUk/view?usp=drivesdk",
       "slot_local": "ราว 30 นาทีหลังอนุมัติ",
       "slot_utc": "2026-12-18T11:55:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
@@ -390,7 +393,10 @@
           "attempts": 0,
           "idem_key": "2026-12-18:B20261218-82F8-2:facebook"
         }
-      }
+      },
+      "approved_sha256": "d48cf9582a7e4bb0eba7a4904b6d5e8ce96a3ddc24708e4e17f4636be7b3437f",
+      "approved_meta": "261f87ab8ac1013e",
+      "approval_msg": "owner-chat-2026-12-18T16:23:13Z"
     },
     {
       "n": 3,
@@ -582,7 +588,7 @@
       "preview_link": "https://drive.google.com/file/d/1G_R5EdYUxpcA_u7W8QJFE_LFB9ezt-oI/view?usp=drivesdk",
       "slot_local": "ราว 30 นาทีหลังอนุมัติ",
       "slot_utc": "2026-12-18T12:19:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
@@ -595,10 +601,31 @@
           "attempts": 0,
           "idem_key": "2026-12-18:B20261218-82F8-3:facebook"
         }
-      }
+      },
+      "approved_sha256": "d8aae1db80a24fca1ec0fa2d352d56a73efe8df5b75e2763b93ec9eb915d5671",
+      "approved_meta": "5a98994e50b2055d",
+      "approval_msg": "owner-chat-2026-12-18T16:23:13Z"
     }
   ],
-  "decisions": [],
+  "decisions": [
+    {
+      "msg": "owner-chat-2026-12-18T16:23:13Z",
+      "at": "2026-12-18T16:23:13Z",
+      "auth": "owner in project chat (no approval email for this make-up batch)",
+      "commands": [
+        [
+          "APPROVE",
+          []
+        ]
+      ],
+      "problems": [],
+      "changes": [
+        "clip 1: APPROVED",
+        "clip 2: APPROVED",
+        "clip 3: APPROVED"
+      ]
+    }
+  ],
   "processed_msgs": [],
   "alerts": []
 }
