@@ -2,7 +2,7 @@
   "batch_id": "B20261218-82F8",
   "date": "2026-12-18",
   "weekday": 4,
-  "status": "DECIDED",
+  "status": "CLOSED",
   "produced_at": "2026-12-18T16:28:33Z",
   "dry_run": false,
   "clips": [
@@ -181,35 +181,41 @@
         }
       },
       "drive_file_id": "1TxklTleGsLc7_rWgUMGQHBT_ifKZtVGK",
-      "preview_link": "https://drive.google.com/file/d/1TxklTleGsLc7_rWgUMGQHBT_ifKZtVGK/view?usp=drivesdk",
+      "preview_link": null,
       "slot_local": "00:00",
       "slot_utc": "2026-12-18T17:00:00Z",
       "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-1:youtube",
           "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnHxg6Jcfk1Haeb9HajbTf8cnFX1S33erHRpU7UFQWjR810shNtNEqhpIS3u4t2BLelMRjchED9imyTEjakd-0pGRsxb1kuJKPJCgcjSpnc",
           "remote_id": "tz4404dVfUs",
           "scheduled_for": "2026-12-18T17:00:00Z",
           "url": "https://youtube.com/shorts/tz4404dVfUs",
-          "uploaded_at": "2026-12-18T16:30:25Z"
+          "uploaded_at": "2026-12-18T16:30:25Z",
+          "published_at": "2026-12-18T17:00:07Z",
+          "file": "CLEANED"
         },
         "facebook": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-1:facebook",
           "remote_id": "1847193156402360",
           "scheduled_for": "2026-12-18T17:00:00Z",
-          "uploaded_at": "2026-12-18T16:30:33Z"
+          "uploaded_at": "2026-12-18T16:30:33Z",
+          "url": "/reel/1847193156402360/",
+          "published_at": "2026-12-18T17:02:12+0000",
+          "file": "CLEANED"
         }
       },
       "approved_sha256": "3236576be7754efaf06718a080e4e4fa95fcd905b3a34c179685aeed439db23c",
       "approved_meta": "22c71deab904dac2",
       "approval_msg": "owner-chat-2026-12-18T16:23:13Z",
-      "slot_fixed": true
+      "slot_fixed": true,
+      "cleaned_at": "2026-12-18T17:17:08Z"
     },
     {
       "n": 2,
@@ -386,35 +392,41 @@
         }
       },
       "drive_file_id": "1deWcNstZOrdUE-Ts-3c1N_nPDw4povUk",
-      "preview_link": "https://drive.google.com/file/d/1deWcNstZOrdUE-Ts-3c1N_nPDw4povUk/view?usp=drivesdk",
+      "preview_link": null,
       "slot_local": "00:05",
       "slot_utc": "2026-12-18T17:05:00Z",
       "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-2:youtube",
           "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnGVsdJMvITW5nKa_GK5T4ivP1JWgUU_ErdQIBfGkN8M0AV5u6uDuODmQN7C756wNZoCmG_-xsdILnk6MHq7iwENXuCdBcrY1LOh-1E5ug",
           "remote_id": "Mn9Z7EmSdg8",
           "scheduled_for": "2026-12-18T17:05:00Z",
           "url": "https://youtube.com/shorts/Mn9Z7EmSdg8",
-          "uploaded_at": "2026-12-18T16:30:37Z"
+          "uploaded_at": "2026-12-18T16:30:37Z",
+          "published_at": "2026-12-18T17:05:03Z",
+          "file": "CLEANED"
         },
         "facebook": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-2:facebook",
           "remote_id": "1562384392384744",
           "scheduled_for": "2026-12-18T17:05:00Z",
-          "uploaded_at": "2026-12-18T16:30:45Z"
+          "uploaded_at": "2026-12-18T16:30:45Z",
+          "url": "/reel/1562384392384744/",
+          "published_at": "2026-12-18T17:05:00+0000",
+          "file": "CLEANED"
         }
       },
       "approved_sha256": "d48cf9582a7e4bb0eba7a4904b6d5e8ce96a3ddc24708e4e17f4636be7b3437f",
       "approved_meta": "261f87ab8ac1013e",
       "approval_msg": "owner-chat-2026-12-18T16:23:13Z",
-      "slot_fixed": true
+      "slot_fixed": true,
+      "cleaned_at": "2026-12-18T17:17:08Z"
     },
     {
       "n": 3,
@@ -603,35 +615,41 @@
         }
       },
       "drive_file_id": "1G_R5EdYUxpcA_u7W8QJFE_LFB9ezt-oI",
-      "preview_link": "https://drive.google.com/file/d/1G_R5EdYUxpcA_u7W8QJFE_LFB9ezt-oI/view?usp=drivesdk",
+      "preview_link": null,
       "slot_local": "00:10",
       "slot_utc": "2026-12-18T17:10:00Z",
       "approval": "APPROVED",
       "asap": true,
       "platforms": {
         "youtube": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-3:youtube",
           "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnHw-adMQXYoiYAFM09bNqHkWu6Pj-Y9ekdrGaafR5DPCS0BJqCsopKLIHLYSy-9RAGxm1__gbDsdQ0-ioJPnoShp07y4bTe0jKqoqzvZA",
           "remote_id": "FitepRvLHKE",
           "scheduled_for": "2026-12-18T17:10:00Z",
           "url": "https://youtube.com/shorts/FitepRvLHKE",
-          "uploaded_at": "2026-12-18T16:30:49Z"
+          "uploaded_at": "2026-12-18T16:30:49Z",
+          "published_at": "2026-12-18T17:10:36Z",
+          "file": "CLEANED"
         },
         "facebook": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2026-12-18:B20261218-82F8-3:facebook",
           "remote_id": "1710969117077443",
           "scheduled_for": "2026-12-18T17:10:00Z",
-          "uploaded_at": "2026-12-18T16:30:57Z"
+          "uploaded_at": "2026-12-18T16:30:57Z",
+          "url": "/reel/1710969117077443/",
+          "published_at": "2026-12-18T17:10:01+0000",
+          "file": "CLEANED"
         }
       },
       "approved_sha256": "d8aae1db80a24fca1ec0fa2d352d56a73efe8df5b75e2763b93ec9eb915d5671",
       "approved_meta": "5a98994e50b2055d",
       "approval_msg": "owner-chat-2026-12-18T16:23:13Z",
-      "slot_fixed": true
+      "slot_fixed": true,
+      "cleaned_at": "2026-12-18T17:17:08Z"
     }
   ],
   "decisions": [
