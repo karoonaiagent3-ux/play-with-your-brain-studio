@@ -104,6 +104,8 @@ def open_batches(now=None):
 
 
 def check_replies(b, svc):
+    if not b.get("email", {}).get("thread_id"):
+        return  # approved directly by the owner (no approval email for this batch)
     msgs = svc["mail"].thread_messages(b["email"]["thread_id"])
     for m in sorted(msgs, key=lambda x: x["internal_ms"]):
         if m["id"] in b["processed_msgs"]:
