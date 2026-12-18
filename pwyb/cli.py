@@ -157,8 +157,46 @@ def status():
                   f"  qc={'pass' if c['qc']['pass'] else 'FAIL'} cleaned={bool(c.get('cleaned_at'))}")
 
 
+def crash_alert(cmd, err):
+    """A pipeline step crashed: email the owner once per step, day and error, in Thai."""
+    import traceback
+    from datetime import date as _date
+    try:
+        key = f"{cmd}|{_date.today().isoformat()}|{type(err).__name__}: {err}"[:300]
+        f = cfg.STATE / "crash_alerts.json"
+        seen = json.loads(f.read_text()) if f.exists() else []
+        if key in seen:
+            return
+        svc = services.get()
+        if not svc["google_real"]:
+            return
+        from . import emailer
+        from .publisher import _sender
+        names = {"produce": "ผลิตคลิปประจำวัน (09:10)", "send-approval": "ส่งอีเมลขออนุมัติ (11:00)",
+                 "approvals": "อ่านคำตอบอนุมัติ/ตั้งเวลาโพสต์", "verify": "ตรวจโพสต์และลบไฟล์"}
+        lines = [f"ขั้นตอน '{names.get(cmd, cmd)}' ทำงานล้มเหลววันนี้ ระบบอาจยังไม่โพสต์จนกว่าจะแก้", "",
+                 f"ข้อผิดพลาด: {store.scrub(f'{type(err).__name__}: {err}')[:300]}", "",
+                 "ไม่ต้องตอบอีเมลนี้ ผู้ดูแลระบบจะตรวจและแก้ให้"]
+        svc["mail"].send(emailer.build_alert("แจ้งเตือน: ระบบโพสต์คลิปทำงานผิดพลาด", lines, _sender(svc)).as_bytes())
+        f.write_text(json.dumps((seen + [key])[-50:], ensure_ascii=False, indent=1))
+        store.log("crash.alert_sent", cmd=cmd)
+    except Exception as e2:
+        store.log("crash.alert_failed", cmd=cmd, error=store.scrub(str(e2))[:200])
+        traceback.print_exc()
+
+
 def main(argv=None):
     argv = argv or sys.argv[1:]
+    cmd = argv[0] if argv else "status"
+    try:
+        return _main(argv)
+    except Exception as e:
+        if cmd in ("produce", "send-approval", "approvals", "verify"):
+            crash_alert(cmd, e)
+        raise
+
+
+def _main(argv):
     cmd = argv[0] if argv else "status"
     day = argv[1] if len(argv) > 1 else None
     if cmd == "produce":

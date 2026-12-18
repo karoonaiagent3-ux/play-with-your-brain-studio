@@ -236,5 +236,18 @@ class Scenarios(unittest.TestCase):
         self.assertEqual(states()[0][0], "PENDING")
 
 
+
+class TestRetiredMechanisms(unittest.TestCase):
+    def test_registry_with_retired_mechanism_still_plans(self):
+        import random
+        from pwyb.showrunner import plan_mechanisms
+        from pwyb.mechanisms import ALL, RETIRED
+        reg = [{"mech": m, "date": "2026-12-17"} for m in RETIRED] + [{"mech": "length", "date": "2026-12-17"}]
+        order = plan_mechanisms("2026-12-18", reg, random.Random(1))
+        self.assertTrue(set(order) <= set(ALL))
+        self.assertFalse(set(order) & RETIRED)
+        self.assertEqual(order[-1], "length")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

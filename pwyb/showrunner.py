@@ -16,7 +16,8 @@ HASHTAGS = "#opticalillusion #illusion #braintest #eyetest #puzzle #shorts"
 def plan_mechanisms(day, registry, rng):
     last_used = {m: "0000" for m in ALL}
     for r in registry:
-        last_used[r["mech"]] = max(last_used[r["mech"]], r["date"])
+        if r["mech"] in last_used:   # retired mechanisms stay in the registry but are no longer planned
+            last_used[r["mech"]] = max(last_used[r["mech"]], r["date"])
     yesterday = (Date.fromisoformat(day) - timedelta(days=1)).isoformat()
     names = list(ALL)
     rng.shuffle(names)
