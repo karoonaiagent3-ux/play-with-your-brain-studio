@@ -6,21 +6,48 @@
       "clip": "B20261216-650C-1",
       "mech": "bistable",
       "hook": "Which way is it spinning? Toward you, or away?",
-      "metrics": "unavailable"
+      "metrics": {
+        "video": "ltCgnjW_tUE",
+        "views": 1319,
+        "averageViewDuration": 27,
+        "averageViewPercentage": 59.160000000000004,
+        "likes": 13,
+        "comments": 2,
+        "shares": 0,
+        "subscribersGained": 0
+      }
     },
     {
       "platform": "youtube",
       "clip": "B20261216-650C-2",
       "mech": "oddone",
       "hook": "One of these is different. Find it.",
-      "metrics": "unavailable"
+      "metrics": {
+        "video": "hEn3yyIdRpo",
+        "views": 993,
+        "averageViewDuration": 22,
+        "averageViewPercentage": 47.91,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 2
+      }
     },
     {
       "platform": "youtube",
       "clip": "B20261216-650C-3",
       "mech": "afterimage",
       "hook": "Stare at the orange dot. Don't look away.",
-      "metrics": "unavailable"
+      "metrics": {
+        "video": "lhlLKZsh8Hc",
+        "views": 1099,
+        "averageViewDuration": 31,
+        "averageViewPercentage": 68.14,
+        "likes": 13,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 2
+      }
     },
     {
       "platform": "youtube",
@@ -41,6 +68,27 @@
       "clip": "B20261217-6CB5-3",
       "mech": "afterimage",
       "hook": "Stare at the orange dot. Don't look away.",
+      "metrics": "unavailable"
+    },
+    {
+      "platform": "youtube",
+      "clip": "B20261218-82F8-1",
+      "mech": "countlogic",
+      "hook": "Gear one spins clockwise. What about the last gear?",
+      "metrics": "unavailable"
+    },
+    {
+      "platform": "youtube",
+      "clip": "B20261218-82F8-2",
+      "mech": "stillmotion",
+      "hook": "Is this picture moving? Yes or no?",
+      "metrics": "unavailable"
+    },
+    {
+      "platform": "youtube",
+      "clip": "B20261218-82F8-3",
+      "mech": "samecolor",
+      "hook": "Which grey bars are darker? Left or right?",
       "metrics": "unavailable"
     },
     {
@@ -317,6 +365,143 @@
           "40": 0.0959
         },
         "post_video_followers": 1
+      }
+    },
+    {
+      "platform": "facebook",
+      "clip": "B20261218-82F8-1",
+      "mech": "countlogic",
+      "hook": "Gear one spins clockwise. What about the last gear?",
+      "metrics": {
+        "post_video_likes_by_reaction_type": {},
+        "post_video_avg_time_watched": 2979,
+        "post_video_social_actions": {},
+        "post_video_view_time": 762827,
+        "blue_reels_play_count": 257,
+        "fb_reels_total_plays": 263,
+        "fb_reels_replay_count": 6,
+        "post_video_retention_graph": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 0.878,
+          "4": 0.7561,
+          "5": 0.6585,
+          "6": 0.6341,
+          "7": 0.6098,
+          "8": 0.6098,
+          "9": 0.561,
+          "10": 0.5366,
+          "11": 0.439,
+          "12": 0.3659,
+          "13": 0.3171,
+          "14": 0.3171,
+          "15": 0.3171,
+          "16": 0.2927,
+          "17": 0.2439,
+          "18": 0.1951,
+          "19": 0.1707,
+          "20": 0.1707,
+          "21": 0.1463,
+          "22": 0.122,
+          "23": 0.0732,
+          "24": 0.0732,
+          "25": 0.0488,
+          "26": 0.0488,
+          "27": 0.0488,
+          "28": 0.0488,
+          "29": 0.0488,
+          "30": 0.0488,
+          "31": 0.0488,
+          "32": 0.0244,
+          "33": 0.0244,
+          "34": 0.0244,
+          "35": 0.0244,
+          "36": 0.0244,
+          "37": 0.0244,
+          "38": 0.0244,
+          "39": 0,
+          "40": 0
+        },
+        "post_video_followers": 0
+      }
+    },
+    {
+      "platform": "facebook",
+      "clip": "B20261218-82F8-2",
+      "mech": "stillmotion",
+      "hook": "Is this picture moving? Yes or no?",
+      "metrics": {
+        "post_video_likes_by_reaction_type": {
+          "REACTION_LIKE": 1
+        },
+        "post_video_avg_time_watched": 4864,
+        "post_video_social_actions": {},
+        "post_video_view_time": 1045912,
+        "blue_reels_play_count": 216,
+        "fb_reels_total_plays": 239,
+        "fb_reels_replay_count": 23,
+        "post_video_retention_graph": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 0.9556,
+          "4": 0.8,
+          "5": 0.6667,
+          "6": 0.5778,
+          "7": 0.5556,
+          "8": 0.4667,
+          "9": 0.3778,
+          "10": 0.3111,
+          "11": 0.3111,
+          "12": 0.2889,
+          "13": 0.2889,
+          "14": 0.2889,
+          "15": 0.2667,
+          "16": 0.2667,
+          "17": 0.2667,
+          "18": 0.2667,
+          "19": 0.2444,
+          "20": 0.2222,
+          "21": 0.2222,
+          "22": 0.2444,
+          "23": 0.2444,
+          "24": 0.2,
+          "25": 0.2,
+          "26": 0.2222,
+          "27": 0.2,
+          "28": 0.2,
+          "29": 0.2,
+          "30": 0.1778,
+          "31": 0.2,
+          "32": 0.1778,
+          "33": 0.1333,
+          "34": 0.1333,
+          "35": 0.1556,
+          "36": 0.1556,
+          "37": 0.1333,
+          "38": 0.1333,
+          "39": 0.1333,
+          "40": 0.1333
+        },
+        "post_video_followers": 1
+      }
+    },
+    {
+      "platform": "facebook",
+      "clip": "B20261218-82F8-3",
+      "mech": "samecolor",
+      "hook": "Which grey bars are darker? Left or right?",
+      "metrics": {
+        "post_video_likes_by_reaction_type": {},
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {},
+        "post_video_view_time": 0,
+        "blue_reels_play_count": 0,
+        "fb_reels_total_plays": 0,
+        "fb_reels_replay_count": 0,
+        "post_video_retention_graph": {},
+        "post_video_followers": 0
       }
     }
   ],
