@@ -1,0 +1,602 @@
+{
+  "batch_id": "B20261219-91BA",
+  "date": "2026-12-19",
+  "weekday": 5,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-19T02:54:18Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261219-91BA-1",
+      "mech": "afterimage",
+      "family": "Color afterimage",
+      "structure": {
+        "mech": "afterimage",
+        "subject": "planet",
+        "test": "white",
+        "frame": "window"
+      },
+      "fingerprint": "17a5e0864b1ac1b5",
+      "solution": "You see a green, yellow planet that is not really there",
+      "observe": "colors that appear on the grey picture",
+      "hook": "Stare at the orange dot. Don't look away.",
+      "reveal": "Your eyes painted the real planet. Nothing on screen changed color.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Stare at the *orange dot*. Don't look away.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Relax your face. Stay on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now! Look. What color is the white?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Your eyes painted the real planet. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again and stare a little longer. The colors get stronger.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.39,
+          "say": "Stare at the *orange dot*. Don't look away.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 3.39,
+          "end": 10.81,
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.81,
+          "end": 17.46,
+          "say": "Relax your face. Stay on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 17.46,
+          "end": 23.53,
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 23.53,
+          "end": 28.6,
+          "say": "Now! Look. What color is the white?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 28.6,
+          "end": 33.63,
+          "say": "Your eyes painted the real planet. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 33.63,
+          "end": 41.02,
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.02,
+          "end": 45.0,
+          "say": "Watch again and stare a little longer. The colors get stronger.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Stare at the dot. Your eyes will color this planet",
+        "yt_description": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "afterimage",
+          "optical illusion",
+          "color illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "84b71a5dafe04269",
+      "sha256": "71890a105baedb0f744c74c7618a2a8bc784efd7af829950c88a13a6f579dc10",
+      "size_mb": 2.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261216-650C-3'] (structure differs)"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.2
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.23,
+          "loop_seam_audio_jump": {
+            "abs": 0.0236,
+            "vs_p99_9_step": 0.13
+          },
+          "image_hash": "1001001010110010101010101000111010001110111000100111000110000100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1Lu8afhTOcVQpA54mkqQrgil3Zg8JePdF",
+      "preview_link": "https://drive.google.com/file/d/1Lu8afhTOcVQpA54mkqQrgil3Zg8JePdF/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-19T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261219-91BA-2",
+      "mech": "length",
+      "family": "Perceived length / size",
+      "structure": {
+        "mech": "length",
+        "subtype": "ebbinghaus",
+        "answer": "equal",
+        "layout": "stacked"
+      },
+      "fingerprint": "7740198475b3a1c3",
+      "solution": "Same size",
+      "observe": "compare the orange circles",
+      "hook": "Pick the bigger orange circle. A or B?",
+      "reveal": "They're exactly the same size.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Pick the bigger orange circle. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No rulers. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the other circles.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "They're exactly the *same* size.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain judges size by comparison. Next to tiny circles, a circle looks big.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.34,
+          "say": "Pick the bigger orange circle. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.34,
+          "end": 10.99,
+          "say": "No rulers. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.99,
+          "end": 19.33,
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 19.33,
+          "end": 26.83,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 26.83,
+          "end": 29.51,
+          "say": "Now let's take away the other circles.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 29.51,
+          "end": 31.91,
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 31.91,
+          "end": 34.53,
+          "say": "They're exactly the *same* size.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.53,
+          "end": 40.72,
+          "say": "Your brain judges size by comparison. Next to tiny circles, a circle looks big.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 40.72,
+          "end": 45.0,
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Trust your eyes? Pick the bigger orange circle",
+        "yt_description": "Which orange circle is bigger? Comment your answer before the reveal. Your brain judges size by comparison. Next to tiny circles, a circle looks big.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "optical illusion",
+          "brain test",
+          "ebbinghaus",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which orange circle is bigger? Comment your answer before the reveal. Your brain judges size by comparison. Next to tiny circles, a circle looks big. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "7fb8ea8db8486ed6",
+      "sha256": "b2e7a7694d949f5bd1c861522df0e991ab4eda863e7ecb92d254e06e37baff56",
+      "size_mb": 3.3,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.3
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.19,
+          "loop_seam_audio_jump": {
+            "abs": 0.0083,
+            "vs_p99_9_step": 0.05
+          },
+          "image_hash": "1001000010110010011010010110100110110010011100010110100010010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "11CQfsrH9JclTA8XDxKILjelsoOkZ_4aB",
+      "preview_link": "https://drive.google.com/file/d/11CQfsrH9JclTA8XDxKILjelsoOkZ_4aB/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-19T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261219-91BA-3",
+      "mech": "adaptation",
+      "family": "Motion aftereffect",
+      "structure": {
+        "mech": "adaptation",
+        "pattern": "rings",
+        "dir": "a",
+        "test": "logo"
+      },
+      "fingerprint": "1cb22e80f8efb7da",
+      "solution": "The still picture seems to flow backwards",
+      "observe": "keep eyes on the dot, then look at the still image",
+      "hook": "Keep your eyes on the orange dot.",
+      "reveal": "Nothing is moving. But it seems to flow backwards.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now look at this. Does it look still to you?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Nothing is moving. But it seems to *flow backwards*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.88,
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 2.88,
+          "end": 10.3,
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.3,
+          "end": 18.43,
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 18.43,
+          "end": 24.79,
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 24.79,
+          "end": 30.79,
+          "say": "Now look at this. Does it look still to you?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 30.79,
+          "end": 34.72,
+          "say": "Nothing is moving. But it seems to *flow backwards*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.72,
+          "end": 41.59,
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.59,
+          "end": 45.0,
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Keep staring. Then the still logo starts to move",
+        "yt_description": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "motion aftereffect",
+          "waterfall illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "4fbd2ac3302119e5",
+      "sha256": "a0a1b8f1b73737bcbd90dcead09f2b560fa65f57d53d78f4e8299440ede30584",
+      "size_mb": 10.6,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261217-6CB5-1'] (structure differs)"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 10.6
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.0
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.74,
+          "loop_seam_audio_jump": {
+            "abs": 0.0174,
+            "vs_p99_9_step": 0.09
+          },
+          "image_hash": "1001000011110000111100001110000011110000111100000110000010100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ChPVxd19Q-07uuZtDzeWYSCHxX_Hy_iq",
+      "preview_link": "https://drive.google.com/file/d/1ChPVxd19Q-07uuZtDzeWYSCHxX_Hy_iq/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-19T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-19:B20261219-91BA-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
