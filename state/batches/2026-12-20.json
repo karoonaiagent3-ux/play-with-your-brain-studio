@@ -1,0 +1,577 @@
+{
+  "batch_id": "B20261220-22B4",
+  "date": "2026-12-20",
+  "weekday": 6,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-20T02:54:07Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261220-22B4-1",
+      "mech": "bistable",
+      "family": "Ambiguous motion direction",
+      "structure": {
+        "mech": "bistable",
+        "subtype": "barber",
+        "aperture": "tall",
+        "stripe": "thin"
+      },
+      "fingerprint": "933a5718f25ddeec",
+      "solution": "The stripes move diagonally; the window shape changes what you see",
+      "observe": "which way the stripes move",
+      "hook": "Which way are the stripes moving?",
+      "reveal": "They were moving diagonally the whole time.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.16,
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.16,
+          "end": 11.64,
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.64,
+          "end": 20.53,
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 20.53,
+          "end": 27.64,
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 27.64,
+          "end": 31.64,
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "start": 31.64,
+          "end": 34.78,
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "start": 34.78,
+          "end": 40.99,
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "start": 40.99,
+          "end": 45.0,
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which way are these stripes moving? Wrong, probably",
+        "yt_description": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "barber pole illusion",
+          "motion illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "5c04fb674b4d1584",
+      "sha256": "7f9da505c7235ce8c725e4db77d3ddf6d0d8e4912b1a53c57103c98750222c6e",
+      "size_mb": 5.3,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 5.3
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -0.9
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.76,
+          "loop_seam_audio_jump": {
+            "abs": 0.0448,
+            "vs_p99_9_step": 0.24
+          },
+          "image_hash": "1001000010110000001100111011001010110010011100110100000000100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ptMoBC15yu3Q2ylID1q4oy2pJR-kCwwu",
+      "preview_link": "https://drive.google.com/file/d/1ptMoBC15yu3Q2ylID1q4oy2pJR-kCwwu/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-20T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261220-22B4-2",
+      "mech": "hidden",
+      "family": "Figure-ground",
+      "structure": {
+        "mech": "hidden",
+        "subtype": "rubin",
+        "profile": "pout",
+        "figure_first": "faces"
+      },
+      "fingerprint": "81da3fc18cb401ae",
+      "solution": "Both: a vase and two faces",
+      "observe": "vase or faces",
+      "hook": "What do you see first? A vase, or two faces?",
+      "reveal": "It's both. Same outline, two pictures.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "What do you see first? A *vase*, or *two faces*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Say it out loud. Your first answer counts.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now try to see a vase. Look at the edges, not the middle.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Watch. I'll swap the colors.",
+          "state": "swap"
+        },
+        {
+          "id": "answer",
+          "say": "It's *both*. Same outline, two pictures.",
+          "state": "outline"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain decides what is the object and what is the background. It can only hold one at a time.",
+          "state": "outline"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again and try to see both at once. Can you?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.96,
+          "say": "What do you see first? A *vase*, or *two faces*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.96,
+          "end": 15.64,
+          "say": "Say it out loud. Your first answer counts.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 15.64,
+          "end": 28.43,
+          "say": "Now try to see a vase. Look at the edges, not the middle.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 28.43,
+          "end": 31.45,
+          "say": "Watch. I'll swap the colors.",
+          "state": "swap"
+        },
+        {
+          "id": "answer",
+          "start": 31.45,
+          "end": 34.8,
+          "say": "It's *both*. Same outline, two pictures.",
+          "state": "outline"
+        },
+        {
+          "id": "explain",
+          "start": 34.8,
+          "end": 41.36,
+          "say": "Your brain decides what is the object and what is the background. It can only hold one at a time.",
+          "state": "outline"
+        },
+        {
+          "id": "replay",
+          "start": 41.36,
+          "end": 45.0,
+          "say": "Watch again and try to see both at once. Can you?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Vase or two faces? What you see first says nothing bad about you",
+        "yt_description": "Vase or faces? Tell us what you saw first. This is a figure-ground illusion: your brain picks one part as the object and the rest as background.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "rubin vase",
+          "figure ground",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Vase or faces? Tell us what you saw first. This is a figure-ground illusion: your brain picks one part as the object and the rest as background. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "91eb413f218df1ca",
+      "sha256": "bfbee95d20b610e095aa2597f931ecb5a096be39162bd80cade56f478a7afef5",
+      "size_mb": 2.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.34,
+          "loop_seam_audio_jump": {
+            "abs": 0.0136,
+            "vs_p99_9_step": 0.08
+          },
+          "image_hash": "1001000011011000100101101000011010010110100101100110000110010100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1V_sN8dKvV_tV5E0-Ur6McsmXZaeVYBbj",
+      "preview_link": "https://drive.google.com/file/d/1V_sN8dKvV_tV5E0-Ur6McsmXZaeVYBbj/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-20T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261220-22B4-3",
+      "mech": "countlogic",
+      "family": "Visual logic / counting",
+      "structure": {
+        "mech": "countlogic",
+        "subtype": "gears",
+        "gears": 6,
+        "layout": "zigzag",
+        "first": "cw"
+      },
+      "fingerprint": "940099cf00348d1e",
+      "solution": "Counterclockwise",
+      "observe": "which way the last gear turns",
+      "hook": "Gear one spins clockwise. What about the last gear?",
+      "reveal": "The last gear turns counterclockwise.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Gear one spins clockwise. What about the last gear?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Every gear touches the next one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Follow the chain, one gear at a time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Let's turn them on.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "say": "The last gear turns *counterclockwise*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Touching gears always turn in opposite directions. So they flip, one by one.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 4.07,
+          "say": "Gear one spins clockwise. What about the last gear?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 4.07,
+          "end": 11.8,
+          "say": "Every gear touches the next one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.8,
+          "end": 20.72,
+          "say": "Follow the chain, one gear at a time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.72,
+          "end": 28.39,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 28.39,
+          "end": 32.89,
+          "say": "Let's turn them on.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "start": 32.89,
+          "end": 35.93,
+          "say": "The last gear turns *counterclockwise*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.93,
+          "end": 41.45,
+          "say": "Touching gears always turn in opposite directions. So they flip, one by one.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Gear puzzle: clockwise or not?",
+        "yt_description": "Clockwise or counterclockwise? Comment before the reveal.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "brain teaser",
+          "logic puzzle",
+          "visual puzzle",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Clockwise or counterclockwise? Comment before the reveal. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "0b3d137a5ae24427",
+      "sha256": "20d42551a9c77c7aa10d932bbd7fc7d50ac506b15066554838864ff43c8589eb",
+      "size_mb": 3.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "hook line was used in the last 60 clips"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.3,
+          "loop_seam_audio_jump": {
+            "abs": 0.0117,
+            "vs_p99_9_step": 0.06
+          },
+          "image_hash": "1011000011100100000110011010010011000010011100010110000010001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1gYqAKuEjn6svJKmXmotbWkO8bgLGc61G",
+      "preview_link": "https://drive.google.com/file/d/1gYqAKuEjn6svJKmXmotbWkO8bgLGc61G/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-20T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-20:B20261220-22B4-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
