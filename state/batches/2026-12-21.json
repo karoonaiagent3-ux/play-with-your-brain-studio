@@ -1,0 +1,612 @@
+{
+  "batch_id": "B20261221-2F2A",
+  "date": "2026-12-21",
+  "weekday": 0,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-21T03:02:23Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261221-2F2A-1",
+      "mech": "samecolor",
+      "family": "Brightness / color contrast",
+      "structure": {
+        "mech": "samecolor",
+        "subtype": "gradient",
+        "shape": "diamond",
+        "answer": "with",
+        "orient": "vertical"
+      },
+      "fingerprint": "401864fe3a53967c",
+      "solution": "B is lighter",
+      "observe": "compare the two patches",
+      "hook": "Is diamond A lighter than B? Or the same?",
+      "reveal": "This time it's real. B is lighter.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Is diamond A lighter than B? Or the *same*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Don't tilt your phone. First answer counts.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "This time it's real. *B* is lighter.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain judges brightness by comparing with the background. On a dark background, grey looks lighter.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch it again. Can you still see the difference?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.45,
+          "say": "Is diamond A lighter than B? Or the *same*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.45,
+          "end": 11.17,
+          "say": "Don't tilt your phone. First answer counts.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.17,
+          "end": 19.55,
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 19.55,
+          "end": 26.73,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 26.73,
+          "end": 29.33,
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 29.33,
+          "end": 31.73,
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 31.73,
+          "end": 34.87,
+          "say": "This time it's real. *B* is lighter.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.87,
+          "end": 41.45,
+          "say": "Your brain judges brightness by comparing with the background. On a dark background, grey looks lighter.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Watch it again. Can you still see the difference?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "These two are the same color. Or are they?",
+        "yt_description": "Which one is lighter? Comment A, B or same before the reveal. Your brain judges color by what is around it.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "color illusion",
+          "brain test",
+          "same color",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which one is lighter? Comment A, B or same before the reveal. Your brain judges color by what is around it. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "7ef2c23a06b5ceef",
+      "sha256": "6b5e116da9169a55214a2618384b94b29270301c9f33e2e7d9b7b0a28ef19b22",
+      "size_mb": 3.0,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.0
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.4
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.33,
+          "loop_seam_audio_jump": {
+            "abs": 0.0229,
+            "vs_p99_9_step": 0.11
+          },
+          "image_hash": "1001000011101000101100101011001010001110101010100111000110000100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1OO_fkcBv1qCeChYCwV9LkuykqizrrzDU",
+      "preview_link": "https://drive.google.com/file/d/1OO_fkcBv1qCeChYCwV9LkuykqizrrzDU/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-21T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261221-2F2A-2",
+      "mech": "stillmotion",
+      "family": "Illusory motion (still image)",
+      "structure": {
+        "mech": "stillmotion",
+        "subtype": "discs",
+        "palette": "red_cyan",
+        "dir": "cw",
+        "grid": "2x2"
+      },
+      "fingerprint": "3b6ec9afc3799ddc",
+      "solution": "It is not moving",
+      "observe": "whether the picture moves",
+      "hook": "Look at the wheels. Are they turning?",
+      "reveal": "It's completely still. The motion was made by your brain.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look at the wheels. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.98,
+          "say": "Look at the wheels. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 2.98,
+          "end": 10.04,
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.04,
+          "end": 18.4,
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 18.4,
+          "end": 25.57,
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 25.57,
+          "end": 28.57,
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "start": 28.57,
+          "end": 32.84,
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 32.84,
+          "end": 41.05,
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.05,
+          "end": 45.0,
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This picture is not moving. So why does it move?",
+        "yt_description": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "moving illusion",
+          "still image",
+          "brain test",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "85cc1f85b68000e2",
+      "sha256": "a278ca43b670b4ea5976d43d4eeb6c130bd2b0e3ac93c78e00341fea8346e41a",
+      "size_mb": 7.6,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 7.6
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.46,
+          "loop_seam_audio_jump": {
+            "abs": 0.0348,
+            "vs_p99_9_step": 0.18
+          },
+          "image_hash": "1001000010110010101100101011001010110010101100100110100110010100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1-dDrGlPrVcTs7gqt8NvAxc7CD215li7c",
+      "preview_link": "https://drive.google.com/file/d/1-dDrGlPrVcTs7gqt8NvAxc7CD215li7c/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-21T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261221-2F2A-3",
+      "mech": "length",
+      "family": "Perceived length / size",
+      "structure": {
+        "mech": "length",
+        "subtype": "ebbinghaus",
+        "answer": "against",
+        "layout": "stacked"
+      },
+      "fingerprint": "6538b61595e68608",
+      "solution": "B is bigger",
+      "observe": "compare the orange circles",
+      "hook": "Look fast. Which orange circle is bigger?",
+      "reveal": "B is actually bigger. Not A.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look fast. Which orange circle is bigger?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the other circles.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "*B* is actually bigger. Not A.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain judges size by comparison. Next to tiny circles, a circle looks big.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.33,
+          "say": "Look fast. Which orange circle is bigger?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.33,
+          "end": 10.74,
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.74,
+          "end": 19.03,
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 19.03,
+          "end": 26.49,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 26.49,
+          "end": 29.17,
+          "say": "Now let's take away the other circles.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 29.17,
+          "end": 31.57,
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 31.57,
+          "end": 34.53,
+          "say": "*B* is actually bigger. Not A.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.53,
+          "end": 40.72,
+          "say": "Your brain judges size by comparison. Next to tiny circles, a circle looks big.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 40.72,
+          "end": 45.0,
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This orange circle test plays tricks on your eyes",
+        "yt_description": "Which orange circle is bigger? Comment your answer before the reveal. Your brain judges size by comparison. Next to tiny circles, a circle looks big.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "optical illusion",
+          "brain test",
+          "ebbinghaus",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which orange circle is bigger? Comment your answer before the reveal. Your brain judges size by comparison. Next to tiny circles, a circle looks big. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "3a0cc9ede6981f9c",
+      "sha256": "fb3c66c63d51c08375ba50a7f6a611fa420548b159359416b7748d4e1cb43d2c",
+      "size_mb": 3.3,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.3
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.19,
+          "loop_seam_audio_jump": {
+            "abs": 0.0034,
+            "vs_p99_9_step": 0.02
+          },
+          "image_hash": "1001000011101000011100011011001001100001011010010101001000100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1yvg5KveQ7lR6PbemodHE3pImO_LalgT0",
+      "preview_link": "https://drive.google.com/file/d/1yvg5KveQ7lR6PbemodHE3pImO_LalgT0/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-21T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-21:B20261221-2F2A-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
