@@ -607,7 +607,9 @@
     }
   ],
   "decisions": [],
-  "processed_msgs": [],
+  "processed_msgs": [
+    "1a296f305cc1da8a"
+  ],
   "alerts": [],
   "email": {
     "id": "1a296f305cc1da8a",
