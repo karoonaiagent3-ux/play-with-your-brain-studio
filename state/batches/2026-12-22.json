@@ -1,0 +1,589 @@
+{
+  "batch_id": "B20261222-3F9C",
+  "date": "2026-12-22",
+  "weekday": 1,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-22T03:00:40Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261222-3F9C-1",
+      "mech": "adaptation",
+      "family": "Motion aftereffect",
+      "structure": {
+        "mech": "adaptation",
+        "pattern": "waterfall",
+        "dir": "b",
+        "test": "logo"
+      },
+      "fingerprint": "871168802f839f08",
+      "solution": "The still picture seems to drift upward",
+      "observe": "keep eyes on the dot, then look at the still image",
+      "hook": "Keep your eyes on the orange dot.",
+      "reveal": "Nothing is moving. But it seems to drift upward.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now look at this. Does it look still to you?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Nothing is moving. But it seems to *drift upward*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.88,
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 2.88,
+          "end": 10.35,
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.35,
+          "end": 18.53,
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 18.53,
+          "end": 24.94,
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 24.94,
+          "end": 30.94,
+          "say": "Now look at this. Does it look still to you?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 30.94,
+          "end": 34.72,
+          "say": "Nothing is moving. But it seems to *drift upward*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.72,
+          "end": 41.59,
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.59,
+          "end": 45.0,
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Stare at the dot. Then look at the logo",
+        "yt_description": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "motion aftereffect",
+          "waterfall illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "dcb4a0c1808eda7c",
+      "sha256": "6c435fd86337e47aa93bcc545799360aafca5282c717f7e6446e0fa3548aa3c1",
+      "size_mb": 6.3,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261219-91BA-3'] (structure differs)"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 6.3
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.65,
+          "loop_seam_audio_jump": {
+            "abs": 0.0017,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1001000011110000111100001110000011101000111000000110000000100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1q_19eYVrP66SZn1e_0SMouDGCJWfSwfS",
+      "preview_link": "https://drive.google.com/file/d/1q_19eYVrP66SZn1e_0SMouDGCJWfSwfS/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-22T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261222-3F9C-2",
+      "mech": "afterimage",
+      "family": "Color afterimage",
+      "structure": {
+        "mech": "afterimage",
+        "subject": "house",
+        "test": "grey",
+        "frame": "window"
+      },
+      "fingerprint": "7bb39c5aebab0951",
+      "solution": "You see a purple, sky house that is not really there",
+      "observe": "colors that appear on the grey picture",
+      "hook": "Keep your eyes on the orange dot.",
+      "reveal": "Your eyes painted the real house. Nothing on screen changed color.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Breathe. Eyes on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now! What colors do you see?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Your eyes painted the real house. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Try it again, then look at a white wall.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.88,
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 2.88,
+          "end": 10.99,
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.99,
+          "end": 17.82,
+          "say": "Breathe. Eyes on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 17.82,
+          "end": 24.57,
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 24.57,
+          "end": 29.44,
+          "say": "Now! What colors do you see?",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 29.44,
+          "end": 34.27,
+          "say": "Your eyes painted the real house. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 34.27,
+          "end": 41.65,
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Try it again, then look at a white wall.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This house is grey. So why do you see colors?",
+        "yt_description": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "afterimage",
+          "optical illusion",
+          "color illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "28ed8cab345072ba",
+      "sha256": "07aa9dc6a9b546018c29f7229a1898564fde1c04a88a8bee7e8a3a480d19a618",
+      "size_mb": 2.6,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.6
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.2
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.1,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.31,
+          "loop_seam_audio_jump": {
+            "abs": 0.0143,
+            "vs_p99_9_step": 0.08
+          },
+          "image_hash": "1001000011110000100011101000111011101000111010000111000110001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1cXu3B-tQRuUAyl3MNdNajSuK2O2gZhWQ",
+      "preview_link": "https://drive.google.com/file/d/1cXu3B-tQRuUAyl3MNdNajSuK2O2gZhWQ/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-22T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261222-3F9C-3",
+      "mech": "hidden",
+      "family": "Figure-ground",
+      "structure": {
+        "mech": "hidden",
+        "subtype": "hidden",
+        "symbol": "3",
+        "cue": "shade",
+        "texture": "dots"
+      },
+      "fingerprint": "ad07d3230958945a",
+      "solution": "The hidden number is 3",
+      "observe": "find the hidden number",
+      "hook": "There's a hidden number in here. Can you find it?",
+      "reveal": "It's the number 3.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "There's a hidden *number* in here. Can you find it?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "say": "Hint. Look for a slightly different shade.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "say": "It's the number *3*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.64,
+          "say": "There's a hidden *number* in here. Can you find it?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.64,
+          "end": 11.81,
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "start": 11.81,
+          "end": 20.85,
+          "say": "Hint. Look for a slightly different shade.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 20.85,
+          "end": 28.51,
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 28.51,
+          "end": 33.09,
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "start": 33.09,
+          "end": 35.21,
+          "say": "It's the number *3*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 35.21,
+          "end": 41.65,
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "There's a number hiding here. Spot it?",
+        "yt_description": "Find the hidden number and comment it before the reveal. Your brain groups similar or moving pieces into one shape.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "hidden image",
+          "brain test",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Find the hidden number and comment it before the reveal. Your brain groups similar or moving pieces into one shape. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "2e03a6726c308042",
+      "sha256": "e5bb2670fcc63ac3d47008758e57549da710934b6e2d06c86557d5f85176fcb6",
+      "size_mb": 8.7,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 8.7
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.42,
+          "loop_seam_audio_jump": {
+            "abs": 0.0291,
+            "vs_p99_9_step": 0.14
+          },
+          "image_hash": "1011001011010100111000001011000010111000111000000110000000010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1tBC79c5oc4Dj_x40LutAaCZPEhQNzyTe",
+      "preview_link": "https://drive.google.com/file/d/1tBC79c5oc4Dj_x40LutAaCZPEhQNzyTe/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-22T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-22:B20261222-3F9C-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
