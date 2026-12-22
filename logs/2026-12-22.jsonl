@@ -9,3 +9,16 @@
 {"t": "2026-12-22T03:00:40Z", "bkk": "2026-12-22 10:00:40", "event": "clip.ready", "clip": "B20261222-3F9C-3", "mech": "hidden", "duration": 45.0, "sha": "e5bb2670fcc6", "drive": true}
 {"t": "2026-12-22T03:00:40Z", "bkk": "2026-12-22 10:00:40", "event": "produce.done", "batch": "B20261222-3F9C", "clips": 3, "wanted": 3}
 {"t": "2026-12-22T04:44:25Z", "bkk": "2026-12-22 11:44:25", "event": "approval.sent", "batch": "B20261222-3F9C", "to": "k***@gmail.com", "minutes_after_1100": 44.4, "clips": 3, "real_mail": true}
+{"t": "2026-12-22T08:00:03Z", "bkk": "2026-12-22 15:00:03", "event": "reply.applied", "batch": "B20261222-3F9C", "msg": "1a29cba17fb70549", "changes": ["clip 1: APPROVED", "clip 2: APPROVED", "clip 3: APPROVED"], "auth": "provider-verified (DKIM/DMARC)"}
+{"t": "2026-12-22T08:00:06Z", "bkk": "2026-12-22 15:00:06", "event": "youtube.session", "clip": "B20261222-3F9C-1", "idem": "2026-12-22:B20261222-3F9C-1:youtube"}
+{"t": "2026-12-22T08:00:07Z", "bkk": "2026-12-22 15:00:07", "event": "post.scheduled", "clip": "B20261222-3F9C-1", "platform": "youtube", "slot_bkk": "18:30", "remote": "HoBMz1Ut-eU", "mode": "live"}
+{"t": "2026-12-22T08:00:08Z", "bkk": "2026-12-22 15:00:08", "event": "facebook.session", "clip": "B20261222-3F9C-1", "idem": "2026-12-22:B20261222-3F9C-1:facebook"}
+{"t": "2026-12-22T08:00:15Z", "bkk": "2026-12-22 15:00:15", "event": "post.scheduled", "clip": "B20261222-3F9C-1", "platform": "facebook", "slot_bkk": "18:30", "remote": "1911744656928779", "mode": "live"}
+{"t": "2026-12-22T08:00:17Z", "bkk": "2026-12-22 15:00:17", "event": "youtube.session", "clip": "B20261222-3F9C-2", "idem": "2026-12-22:B20261222-3F9C-2:youtube"}
+{"t": "2026-12-22T08:00:18Z", "bkk": "2026-12-22 15:00:18", "event": "post.scheduled", "clip": "B20261222-3F9C-2", "platform": "youtube", "slot_bkk": "18:55", "remote": "6L_6J8y2YQQ", "mode": "live"}
+{"t": "2026-12-22T08:00:20Z", "bkk": "2026-12-22 15:00:20", "event": "facebook.session", "clip": "B20261222-3F9C-2", "idem": "2026-12-22:B20261222-3F9C-2:facebook"}
+{"t": "2026-12-22T08:00:26Z", "bkk": "2026-12-22 15:00:26", "event": "post.scheduled", "clip": "B20261222-3F9C-2", "platform": "facebook", "slot_bkk": "18:55", "remote": "1434824028482983", "mode": "live"}
+{"t": "2026-12-22T08:00:28Z", "bkk": "2026-12-22 15:00:28", "event": "youtube.session", "clip": "B20261222-3F9C-3", "idem": "2026-12-22:B20261222-3F9C-3:youtube"}
+{"t": "2026-12-22T08:00:29Z", "bkk": "2026-12-22 15:00:29", "event": "post.scheduled", "clip": "B20261222-3F9C-3", "platform": "youtube", "slot_bkk": "19:19", "remote": "FlkCZuaiGOc", "mode": "live"}
+{"t": "2026-12-22T08:00:30Z", "bkk": "2026-12-22 15:00:30", "event": "facebook.session", "clip": "B20261222-3F9C-3", "idem": "2026-12-22:B20261222-3F9C-3:facebook"}
+{"t": "2026-12-22T08:00:36Z", "bkk": "2026-12-22 15:00:36", "event": "post.scheduled", "clip": "B20261222-3F9C-3", "platform": "facebook", "slot_bkk": "19:19", "remote": "2263161644263528", "mode": "live"}
