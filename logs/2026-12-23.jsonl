@@ -8,3 +8,4 @@
 {"t": "2026-12-23T03:01:16Z", "bkk": "2026-12-23 10:01:16", "event": "qc.result", "clip": "B20261223-5AF0-3", "attempt": 1, "mech": "stillmotion", "passed": true, "issues": [], "warnings": []}
 {"t": "2026-12-23T03:01:18Z", "bkk": "2026-12-23 10:01:18", "event": "clip.ready", "clip": "B20261223-5AF0-3", "mech": "stillmotion", "duration": 45.0, "sha": "7239b599d1bd", "drive": true}
 {"t": "2026-12-23T03:01:18Z", "bkk": "2026-12-23 10:01:18", "event": "produce.done", "batch": "B20261223-5AF0", "clips": 3, "wanted": 3}
+{"t": "2026-12-23T04:46:00Z", "bkk": "2026-12-23 11:46:00", "event": "approval.sent", "batch": "B20261223-5AF0", "to": "k***@gmail.com", "minutes_after_1100": 46.0, "clips": 3, "real_mail": true}
