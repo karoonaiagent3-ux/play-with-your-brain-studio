@@ -1,0 +1,602 @@
+{
+  "batch_id": "B20261223-5AF0",
+  "date": "2026-12-23",
+  "weekday": 2,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-23T03:01:18Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261223-5AF0-1",
+      "mech": "countlogic",
+      "family": "Visual logic / counting",
+      "structure": {
+        "mech": "countlogic",
+        "subtype": "squares",
+        "grid": [
+          2,
+          2
+        ]
+      },
+      "fingerprint": "c4887c12b2b9ddba",
+      "solution": "5 squares",
+      "observe": "count the squares",
+      "hook": "Count the squares. Most people say the wrong number.",
+      "reveal": "The answer is 5.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Count the squares. Most people say the wrong number.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Big ones count too.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look for squares made of smaller squares.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "say": "The answer is *5*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Every size hides more squares. Small, medium and the big one around everything.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.62,
+          "say": "Count the squares. Most people say the wrong number.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.62,
+          "end": 11.36,
+          "say": "Big ones count too.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.36,
+          "end": 20.75,
+          "say": "Look for squares made of smaller squares.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.75,
+          "end": 28.95,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 28.95,
+          "end": 33.45,
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "start": 33.45,
+          "end": 35.66,
+          "say": "The answer is *5*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.66,
+          "end": 41.45,
+          "say": "Every size hides more squares. Small, medium and the big one around everything.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Count the squares. Be honest",
+        "yt_description": "How many squares did you count? Comment your number before the reveal.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "brain teaser",
+          "logic puzzle",
+          "visual puzzle",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "How many squares did you count? Comment your number before the reveal. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "3ee8d1e3503259d5",
+      "sha256": "80683d40ca3a071239fabffe5ddf95eda2114de53856f35bd1afd2172efb29cf",
+      "size_mb": 2.7,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.7
+          },
+          "loudness": {
+            "integrated_lufs": -14.2,
+            "true_peak_dbfs": -1.0
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.6,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.32,
+          "loop_seam_audio_jump": {
+            "abs": 0.0077,
+            "vs_p99_9_step": 0.04
+          },
+          "image_hash": "1011000001101001110101001101010011010100011100000110000010010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ru9TFyngKhH7cfuq0mT0n3zhdgf3nOjV",
+      "preview_link": "https://drive.google.com/file/d/1ru9TFyngKhH7cfuq0mT0n3zhdgf3nOjV/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-23T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261223-5AF0-2",
+      "mech": "bistable",
+      "family": "Ambiguous motion direction",
+      "structure": {
+        "mech": "bistable",
+        "subtype": "sfm",
+        "shape": "torus",
+        "axis": "horizontal",
+        "reveal": "back_first"
+      },
+      "fingerprint": "a8277060b45ad43f",
+      "solution": "Both directions are correct: there is no depth information",
+      "observe": "which way it spins",
+      "hook": "Which way is it spinning? Toward you, or away?",
+      "reveal": "Same dots. Opposite spin. Both answers are right.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which way is it spinning? *Toward you*, or *away*?",
+          "state": "spin"
+        },
+        {
+          "id": "rules",
+          "say": "Keep your eyes on the orange dot.",
+          "state": "spin"
+        },
+        {
+          "id": "think",
+          "say": "Keep watching. It might suddenly flip.",
+          "state": "spin"
+        },
+        {
+          "id": "lock",
+          "say": "Which way is it going for you right now?",
+          "state": "spin"
+        },
+        {
+          "id": "event",
+          "say": "Now I'll make the back dots big and bright.",
+          "state": "depthA"
+        },
+        {
+          "id": "flip",
+          "say": "And now the front dots.",
+          "state": "depthB"
+        },
+        {
+          "id": "answer",
+          "say": "Same dots. Opposite spin. *Both* answers are right.",
+          "state": "flat"
+        },
+        {
+          "id": "explain",
+          "say": "With no depth clues, your brain has to guess what's in front. And it can change its guess.",
+          "state": "flat"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again and try to flip it on purpose.",
+          "state": "spin"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 4.17,
+          "say": "Which way is it spinning? *Toward you*, or *away*?",
+          "state": "spin"
+        },
+        {
+          "id": "rules",
+          "start": 4.17,
+          "end": 10.38,
+          "say": "Keep your eyes on the orange dot.",
+          "state": "spin"
+        },
+        {
+          "id": "think",
+          "start": 10.38,
+          "end": 17.55,
+          "say": "Keep watching. It might suddenly flip.",
+          "state": "spin"
+        },
+        {
+          "id": "lock",
+          "start": 17.55,
+          "end": 23.51,
+          "say": "Which way is it going for you right now?",
+          "state": "spin"
+        },
+        {
+          "id": "event",
+          "start": 23.51,
+          "end": 27.89,
+          "say": "Now I'll make the back dots big and bright.",
+          "state": "depthA"
+        },
+        {
+          "id": "flip",
+          "start": 27.89,
+          "end": 31.89,
+          "say": "And now the front dots.",
+          "state": "depthB"
+        },
+        {
+          "id": "answer",
+          "start": 31.89,
+          "end": 36.21,
+          "say": "Same dots. Opposite spin. *Both* answers are right.",
+          "state": "flat"
+        },
+        {
+          "id": "explain",
+          "start": 36.21,
+          "end": 41.65,
+          "say": "With no depth clues, your brain has to guess what's in front. And it can change its guess.",
+          "state": "flat"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Watch again and try to flip it on purpose.",
+          "state": "spin"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which way is it spinning? Both answers are right",
+        "yt_description": "Left or right? Tell us which way you saw it spin first. With no depth clues, your brain has to guess, and it can flip.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "spinning illusion",
+          "bistable",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Left or right? Tell us which way you saw it spin first. With no depth clues, your brain has to guess, and it can flip. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "18dd7a5cd6764e06",
+      "sha256": "d2d385421932ee7632c0cda5d28d06f6096576a958c285112af4670a41236b17",
+      "size_mb": 14.3,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 14.3
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.7
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.76,
+          "loop_seam_audio_jump": {
+            "abs": 0.0136,
+            "vs_p99_9_step": 0.07
+          },
+          "image_hash": "1011000011001100011100011100110011101100011100010110000010010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1SFjJRTBSOTcsGWP5uS2JKUs9aMDd20rI",
+      "preview_link": "https://drive.google.com/file/d/1SFjJRTBSOTcsGWP5uS2JKUs9aMDd20rI/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-23T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261223-5AF0-3",
+      "mech": "stillmotion",
+      "family": "Illusory motion (still image)",
+      "structure": {
+        "mech": "stillmotion",
+        "subtype": "waves",
+        "palette": "pink_green",
+        "dir": "cw",
+        "rows": 6
+      },
+      "fingerprint": "2e3310dbefd0743b",
+      "solution": "It is not moving",
+      "observe": "whether the picture moves",
+      "hook": "Look at the waves. Are they sliding?",
+      "reveal": "It's completely still. The motion was made by your brain.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look at the waves. Are they *sliding*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.12,
+          "say": "Look at the waves. Are they *sliding*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.12,
+          "end": 10.13,
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.13,
+          "end": 18.45,
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 18.45,
+          "end": 25.57,
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 25.57,
+          "end": 28.57,
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "start": 28.57,
+          "end": 32.84,
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 32.84,
+          "end": 41.05,
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.05,
+          "end": 45.0,
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This picture is not moving. So why does it move?",
+        "yt_description": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "moving illusion",
+          "still image",
+          "brain test",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "85cc1f85b68000e2",
+      "sha256": "7239b599d1bdc4b29e4ba3159f290b2aa4a3d832d2cf8748df3a34601c9af56f",
+      "size_mb": 3.7,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.7
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.49,
+          "loop_seam_audio_jump": {
+            "abs": 0.0024,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1011001010110000100110101000001010101010111000100110000110001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "158UOjeTuwVzI4eH1PhBxCmyBdZRPiWOE",
+      "preview_link": "https://drive.google.com/file/d/158UOjeTuwVzI4eH1PhBxCmyBdZRPiWOE/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-23T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-23:B20261223-5AF0-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
