@@ -606,7 +606,9 @@
     }
   ],
   "decisions": [],
-  "processed_msgs": [],
+  "processed_msgs": [
+    "1a2a65fc7f4aae90"
+  ],
   "alerts": [],
   "email": {
     "id": "1a2a65fc7f4aae90",
