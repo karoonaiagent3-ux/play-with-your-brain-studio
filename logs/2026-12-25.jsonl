@@ -9,3 +9,4 @@
 {"t": "2026-12-25T03:01:30Z", "bkk": "2026-12-25 10:01:30", "event": "qc.result", "clip": "B20261225-F11F-3", "attempt": 2, "mech": "bistable", "passed": true, "issues": [], "warnings": ["looks visually close to ['B20261220-22B4-1'] (structure differs)", "hook line was used in the last 60 clips"]}
 {"t": "2026-12-25T03:01:32Z", "bkk": "2026-12-25 10:01:32", "event": "clip.ready", "clip": "B20261225-F11F-3", "mech": "bistable", "duration": 45.0, "sha": "a96373a309bc", "drive": true}
 {"t": "2026-12-25T03:01:32Z", "bkk": "2026-12-25 10:01:32", "event": "produce.done", "batch": "B20261225-F11F", "clips": 3, "wanted": 3}
+{"t": "2026-12-25T04:49:27Z", "bkk": "2026-12-25 11:49:27", "event": "approval.sent", "batch": "B20261225-F11F", "to": "k***@gmail.com", "minutes_after_1100": 49.5, "clips": 3, "real_mail": true}
