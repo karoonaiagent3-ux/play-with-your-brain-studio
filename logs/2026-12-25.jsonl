@@ -1,2 +1,11 @@
 {"t": "2026-12-24T20:30:48Z", "bkk": "2026-12-25 03:30:48", "event": "analytics.done", "rows": 54}
 {"t": "2026-12-25T01:57:54Z", "bkk": "2026-12-25 08:57:54", "event": "accounts.verified", "problems": [], "yt": "live", "fb": "live"}
+{"t": "2026-12-25T02:54:04Z", "bkk": "2026-12-25 09:54:04", "event": "showrunner.plan", "date": "2026-12-25", "batch": "B20261225-F11F", "order": ["hidden", "afterimage", "bistable", "stillmotion", "countlogic"]}
+{"t": "2026-12-25T02:55:12Z", "bkk": "2026-12-25 09:55:12", "event": "qc.result", "clip": "B20261225-F11F-1", "attempt": 1, "mech": "hidden", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-25T02:55:14Z", "bkk": "2026-12-25 09:55:14", "event": "clip.ready", "clip": "B20261225-F11F-1", "mech": "hidden", "duration": 45.0, "sha": "ecd1dd2fdca0", "drive": true}
+{"t": "2026-12-25T02:56:19Z", "bkk": "2026-12-25 09:56:19", "event": "qc.result", "clip": "B20261225-F11F-2", "attempt": 1, "mech": "afterimage", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-25T02:56:21Z", "bkk": "2026-12-25 09:56:21", "event": "clip.ready", "clip": "B20261225-F11F-2", "mech": "afterimage", "duration": 45.0, "sha": "883c4b7ac663", "drive": true}
+{"t": "2026-12-25T02:58:59Z", "bkk": "2026-12-25 09:58:59", "event": "qc.result", "clip": "B20261225-F11F-3", "attempt": 1, "mech": "bistable", "passed": false, "issues": ["peak -0.8 dBFS too hot (risk of distortion)"], "warnings": ["hook line was used in the last 60 clips"]}
+{"t": "2026-12-25T03:01:30Z", "bkk": "2026-12-25 10:01:30", "event": "qc.result", "clip": "B20261225-F11F-3", "attempt": 2, "mech": "bistable", "passed": true, "issues": [], "warnings": ["looks visually close to ['B20261220-22B4-1'] (structure differs)", "hook line was used in the last 60 clips"]}
+{"t": "2026-12-25T03:01:32Z", "bkk": "2026-12-25 10:01:32", "event": "clip.ready", "clip": "B20261225-F11F-3", "mech": "bistable", "duration": 45.0, "sha": "a96373a309bc", "drive": true}
+{"t": "2026-12-25T03:01:32Z", "bkk": "2026-12-25 10:01:32", "event": "produce.done", "batch": "B20261225-F11F", "clips": 3, "wanted": 3}
