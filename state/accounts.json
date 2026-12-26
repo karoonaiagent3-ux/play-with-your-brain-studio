@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T01:57:52Z",
+  "checked_at": "2026-12-26T01:53:47Z",
   "dry_run": false,
   "youtube_mode": "live",
   "facebook_mode": "live",
@@ -16,7 +16,7 @@
     "name": "Play With Your Brain",
     "link": "https://www.facebook.com/1500640076469706",
     "username": "PlayWithYourBrain",
-    "fan_count": 6
+    "fan_count": 8
   },
   "facebook_token": {
     "checked": true,
