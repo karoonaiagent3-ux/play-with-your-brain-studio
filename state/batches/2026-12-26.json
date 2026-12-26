@@ -1,0 +1,587 @@
+{
+  "batch_id": "B20261226-56DF",
+  "date": "2026-12-26",
+  "weekday": 5,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-26T02:57:40Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261226-56DF-1",
+      "mech": "stillmotion",
+      "family": "Illusory motion (still image)",
+      "structure": {
+        "mech": "stillmotion",
+        "subtype": "rings",
+        "palette": "purple_lime",
+        "dir": "ccw",
+        "rings": 6
+      },
+      "fingerprint": "782729914d0eda26",
+      "solution": "It is not moving",
+      "observe": "whether the picture moves",
+      "hook": "Look at the rings. Are they turning?",
+      "reveal": "It never moved. Not one pixel. Every frame is the same picture.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look at the rings. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "say": "It never moved. *Not one pixel.* Every frame is the same picture.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again. Stare at the dot, and the motion stops.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.0,
+          "say": "Look at the rings. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.0,
+          "end": 9.81,
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 9.81,
+          "end": 17.93,
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 17.93,
+          "end": 24.85,
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 24.85,
+          "end": 27.85,
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "start": 27.85,
+          "end": 32.91,
+          "say": "It never moved. *Not one pixel.* Every frame is the same picture.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 32.91,
+          "end": 41.11,
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.11,
+          "end": 45.0,
+          "say": "Watch again. Stare at the dot, and the motion stops.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This picture is not moving. So why does it move?",
+        "yt_description": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "moving illusion",
+          "still image",
+          "brain test",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "85cc1f85b68000e2",
+      "sha256": "a80f2624c89173ff2fe99d041326ae6cfa39a177ccfafd0db97253be3f9e51c9",
+      "size_mb": 7.4,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 7.4
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.8
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.1,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.45,
+          "loop_seam_audio_jump": {
+            "abs": 0.0181,
+            "vs_p99_9_step": 0.1
+          },
+          "image_hash": "1011000011110000100011101011001010110010100011100110000110000100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1db7G2ODvEl-n-NnQbk1BuZRLE_iZBbdO",
+      "preview_link": "https://drive.google.com/file/d/1db7G2ODvEl-n-NnQbk1BuZRLE_iZBbdO/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-26T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261226-56DF-2",
+      "mech": "countlogic",
+      "family": "Visual logic / counting",
+      "structure": {
+        "mech": "countlogic",
+        "subtype": "triangles",
+        "base": 3,
+        "cross": 2
+      },
+      "fingerprint": "f795dc9216915c5e",
+      "solution": "9 triangles",
+      "observe": "count the triangles",
+      "hook": "Count the triangles. Take your time.",
+      "reveal": "There are 9 triangles.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Count the triangles. Take your time.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Triangles can overlap. Big ones count.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Check the thin ones and the big outer one.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "say": "There are *9* triangles.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Count by size: one slice, two slices, and so on. Every strip repeats the pattern.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again. Did you get it on the first try?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.13,
+          "say": "Count the triangles. Take your time.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.13,
+          "end": 11.69,
+          "say": "Triangles can overlap. Big ones count.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.69,
+          "end": 20.82,
+          "say": "Check the thin ones and the big outer one.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.82,
+          "end": 28.54,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 28.54,
+          "end": 33.04,
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "start": 33.04,
+          "end": 35.43,
+          "say": "There are *9* triangles.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.43,
+          "end": 41.45,
+          "say": "Count by size: one slice, two slices, and so on. Every strip repeats the pattern.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Watch again. Did you get it on the first try?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "How many triangles do you see?",
+        "yt_description": "How many triangles? Comment your number before the reveal.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "brain teaser",
+          "logic puzzle",
+          "visual puzzle",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "How many triangles? Comment your number before the reveal. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "1f5bdd92cf094b79",
+      "sha256": "3d922153607a2b9c0934ecab4eb0722f348a2d0c65e5f8329408a6ab0e83e113",
+      "size_mb": 3.1,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.1
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 1,
+          "loop_seam_video_diff": 0.33,
+          "loop_seam_audio_jump": {
+            "abs": 0.0009,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1001000011110000001100111111000011010100110100000110000110010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1IStuoOpxIo6YB2Dm84HkiSxPM4Lw6XXm",
+      "preview_link": "https://drive.google.com/file/d/1IStuoOpxIo6YB2Dm84HkiSxPM4Lw6XXm/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-26T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261226-56DF-3",
+      "mech": "adaptation",
+      "family": "Motion aftereffect",
+      "structure": {
+        "mech": "adaptation",
+        "pattern": "spokes",
+        "dir": "b",
+        "test": "hand"
+      },
+      "fingerprint": "1adaa30e095eed5a",
+      "solution": "The still picture seems to rotate backwards",
+      "observe": "keep eyes on the dot, then look at the still image",
+      "hook": "Keep your eyes on the orange dot.",
+      "reveal": "Nothing is moving. But it seems to rotate backwards.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now! Look at your hand.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Nothing is moving. But it seems to *rotate backwards*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.88,
+          "say": "Keep your eyes on the *orange dot*.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 2.88,
+          "end": 10.41,
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.41,
+          "end": 18.65,
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 18.65,
+          "end": 25.12,
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 25.12,
+          "end": 30.62,
+          "say": "Now! Look at your hand.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 30.62,
+          "end": 34.72,
+          "say": "Nothing is moving. But it seems to *rotate backwards*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.72,
+          "end": 41.59,
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.59,
+          "end": 45.0,
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Stare at the dot, then look at your hand",
+        "yt_description": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "motion aftereffect",
+          "waterfall illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "2d2bc8948b580431",
+      "sha256": "301ef0177b24d5a5aaaf1533a9f751a083097848af29e0793727aba39af1c9eb",
+      "size_mb": 6.6,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 6.6
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -0.9
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 1.98,
+          "loop_seam_audio_jump": {
+            "abs": 0.0046,
+            "vs_p99_9_step": 0.02
+          },
+          "image_hash": "1001000011110000111001001011100011011010110110000110000001000000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1viWtjRnyCgRt_WR69j3re84KW1QM50Ga",
+      "preview_link": "https://drive.google.com/file/d/1viWtjRnyCgRt_WR69j3re84KW1QM50Ga/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-26T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-26:B20261226-56DF-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
