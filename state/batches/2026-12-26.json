@@ -2,7 +2,7 @@
   "batch_id": "B20261226-56DF",
   "date": "2026-12-26",
   "weekday": 5,
-  "status": "EMAIL_SENT",
+  "status": "DECIDED",
   "produced_at": "2026-12-26T02:57:40Z",
   "dry_run": false,
   "clips": [
@@ -184,19 +184,30 @@
       "preview_link": "https://drive.google.com/file/d/1db7G2ODvEl-n-NnQbk1BuZRLE_iZBbdO/view?usp=drivesdk",
       "slot_local": "18:30",
       "slot_utc": "2026-12-26T11:30:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "platforms": {
         "youtube": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-1:youtube"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-1:youtube",
+          "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnHJAt2J2dfcWhyoce_JB-cJAHFV95233LzfKrbid8KF0bltKh0d8MGeDB3Yue15BRHuxucFCWzlxYs9jg17l9nRDtEuJauWuIfR1tYczA",
+          "remote_id": "Kk6qJqml6hs",
+          "scheduled_for": "2026-12-26T11:30:00Z",
+          "url": "https://youtube.com/shorts/Kk6qJqml6hs",
+          "uploaded_at": "2026-12-26T07:49:55Z"
         },
         "facebook": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-1:facebook"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-1:facebook",
+          "remote_id": "2177265366491665",
+          "scheduled_for": "2026-12-26T11:30:00Z",
+          "uploaded_at": "2026-12-26T07:50:02Z"
         }
-      }
+      },
+      "approved_sha256": "a80f2624c89173ff2fe99d041326ae6cfa39a177ccfafd0db97253be3f9e51c9",
+      "approved_meta": "85cc1f85b68000e2",
+      "approval_msg": "1a2b14a74fab9371"
     },
     {
       "n": 2,
@@ -375,19 +386,30 @@
       "preview_link": "https://drive.google.com/file/d/1IStuoOpxIo6YB2Dm84HkiSxPM4Lw6XXm/view?usp=drivesdk",
       "slot_local": "18:55",
       "slot_utc": "2026-12-26T11:55:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "platforms": {
         "youtube": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-2:youtube"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-2:youtube",
+          "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnGlf_J2pzU4qQwQAuy_AqRp7vgotbpbZ8PUvKzQz1Awkr_T2b6WQfBJCTSGWfbnkduKKkZgg7BzAl4vtaDTAvKLAYpXUlxB2LKoE-gcoA",
+          "remote_id": "kAPp1NWtkhI",
+          "scheduled_for": "2026-12-26T11:55:00Z",
+          "url": "https://youtube.com/shorts/kAPp1NWtkhI",
+          "uploaded_at": "2026-12-26T07:50:05Z"
         },
         "facebook": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-2:facebook"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-2:facebook",
+          "remote_id": "4630625870489811",
+          "scheduled_for": "2026-12-26T11:55:00Z",
+          "uploaded_at": "2026-12-26T07:50:13Z"
         }
-      }
+      },
+      "approved_sha256": "3d922153607a2b9c0934ecab4eb0722f348a2d0c65e5f8329408a6ab0e83e113",
+      "approved_meta": "1f5bdd92cf094b79",
+      "approval_msg": "1a2b14a74fab9371"
     },
     {
       "n": 3,
@@ -566,24 +588,54 @@
       "preview_link": "https://drive.google.com/file/d/1viWtjRnyCgRt_WR69j3re84KW1QM50Ga/view?usp=drivesdk",
       "slot_local": "19:19",
       "slot_utc": "2026-12-26T12:19:00Z",
-      "approval": "PENDING",
+      "approval": "APPROVED",
       "platforms": {
         "youtube": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-3:youtube"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-3:youtube",
+          "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnH2xPzQjLcVmN0KWpEXAcFUDoRJtOIXbYAZUlvfjxJJwSmQqr6GiRF324ZF5ciLJcRHt1vXldjbYcLPQRTDowM0mTZsaLDLNYk11VFYwWg",
+          "remote_id": "FLMD6oAqe18",
+          "scheduled_for": "2026-12-26T12:19:00Z",
+          "url": "https://youtube.com/shorts/FLMD6oAqe18",
+          "uploaded_at": "2026-12-26T07:50:17Z"
         },
         "facebook": {
-          "state": "PENDING",
-          "attempts": 0,
-          "idem_key": "2026-12-26:B20261226-56DF-3:facebook"
+          "state": "SCHEDULED",
+          "attempts": 1,
+          "idem_key": "2026-12-26:B20261226-56DF-3:facebook",
+          "remote_id": "1554896466458270",
+          "scheduled_for": "2026-12-26T12:19:00Z",
+          "uploaded_at": "2026-12-26T07:50:24Z"
         }
-      }
+      },
+      "approved_sha256": "301ef0177b24d5a5aaaf1533a9f751a083097848af29e0793727aba39af1c9eb",
+      "approved_meta": "2d2bc8948b580431",
+      "approval_msg": "1a2b14a74fab9371"
     }
   ],
-  "decisions": [],
+  "decisions": [
+    {
+      "msg": "1a2b14a74fab9371",
+      "at": "2026-12-26T07:39:22Z",
+      "auth": "provider-verified (DKIM/DMARC)",
+      "commands": [
+        [
+          "APPROVE",
+          []
+        ]
+      ],
+      "problems": [],
+      "changes": [
+        "clip 1: APPROVED",
+        "clip 2: APPROVED",
+        "clip 3: APPROVED"
+      ]
+    }
+  ],
   "processed_msgs": [
-    "1a2b0a69f547b31b"
+    "1a2b0a69f547b31b",
+    "1a2b14a74fab9371"
   ],
   "alerts": [],
   "email": {
