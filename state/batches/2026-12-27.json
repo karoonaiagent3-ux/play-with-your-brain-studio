@@ -611,7 +611,9 @@
     }
   ],
   "decisions": [],
-  "processed_msgs": [],
+  "processed_msgs": [
+    "1a2b5cfb9d80da62"
+  ],
   "alerts": [],
   "email": {
     "id": "1a2b5cfb9d80da62",
