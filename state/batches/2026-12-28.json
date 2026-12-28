@@ -1,0 +1,602 @@
+{
+  "batch_id": "B20261228-A389",
+  "date": "2026-12-28",
+  "weekday": 0,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-28T02:59:51Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261228-A389-1",
+      "mech": "bistable",
+      "family": "Ambiguous motion direction",
+      "structure": {
+        "mech": "bistable",
+        "subtype": "sfm",
+        "shape": "sphere",
+        "axis": "vertical",
+        "reveal": "front_first"
+      },
+      "fingerprint": "bd3f301d336ca505",
+      "solution": "Both directions are correct: there is no depth information",
+      "observe": "which way it spins",
+      "hook": "Which way is it spinning? Left, or right?",
+      "reveal": "Same dots. Opposite spin. Both answers are right.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which way is it spinning? *Left*, or *right*?",
+          "state": "spin"
+        },
+        {
+          "id": "rules",
+          "say": "Keep your eyes on the orange dot.",
+          "state": "spin"
+        },
+        {
+          "id": "think",
+          "say": "Keep watching. It might suddenly flip.",
+          "state": "spin"
+        },
+        {
+          "id": "lock",
+          "say": "Which way is it going for you right now?",
+          "state": "spin"
+        },
+        {
+          "id": "event",
+          "say": "Now I'll make the front dots big and bright.",
+          "state": "depthA"
+        },
+        {
+          "id": "flip",
+          "say": "And now the back dots.",
+          "state": "depthB"
+        },
+        {
+          "id": "answer",
+          "say": "Same dots. Opposite spin. *Both* answers are right.",
+          "state": "flat"
+        },
+        {
+          "id": "explain",
+          "say": "With no depth clues, your brain has to guess what's in front. And it can change its guess.",
+          "state": "flat"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again and try to flip it on purpose.",
+          "state": "spin"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.83,
+          "say": "Which way is it spinning? *Left*, or *right*?",
+          "state": "spin"
+        },
+        {
+          "id": "rules",
+          "start": 3.83,
+          "end": 10.15,
+          "say": "Keep your eyes on the orange dot.",
+          "state": "spin"
+        },
+        {
+          "id": "think",
+          "start": 10.15,
+          "end": 17.43,
+          "say": "Keep watching. It might suddenly flip.",
+          "state": "spin"
+        },
+        {
+          "id": "lock",
+          "start": 17.43,
+          "end": 23.49,
+          "say": "Which way is it going for you right now?",
+          "state": "spin"
+        },
+        {
+          "id": "event",
+          "start": 23.49,
+          "end": 27.89,
+          "say": "Now I'll make the front dots big and bright.",
+          "state": "depthA"
+        },
+        {
+          "id": "flip",
+          "start": 27.89,
+          "end": 31.89,
+          "say": "And now the back dots.",
+          "state": "depthB"
+        },
+        {
+          "id": "answer",
+          "start": 31.89,
+          "end": 36.21,
+          "say": "Same dots. Opposite spin. *Both* answers are right.",
+          "state": "flat"
+        },
+        {
+          "id": "explain",
+          "start": 36.21,
+          "end": 41.65,
+          "say": "With no depth clues, your brain has to guess what's in front. And it can change its guess.",
+          "state": "flat"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Watch again and try to flip it on purpose.",
+          "state": "spin"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which way is it spinning? Both answers are right",
+        "yt_description": "Left or right? Tell us which way you saw it spin first. With no depth clues, your brain has to guess, and it can flip.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "spinning illusion",
+          "bistable",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Left or right? Tell us which way you saw it spin first. With no depth clues, your brain has to guess, and it can flip. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "18dd7a5cd6764e06",
+      "sha256": "4a89bfc272a88577e686a5efd5aa66f36baaf53ceecfe656e4d452218b5e452a",
+      "size_mb": 19.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 19.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.83,
+          "loop_seam_audio_jump": {
+            "abs": 0.0216,
+            "vs_p99_9_step": 0.12
+          },
+          "image_hash": "1001000011101000011110011101110011100100011100010101000010100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1nUqzdS0WL-asWPyUuSstsknxj53e1G7l",
+      "preview_link": "https://drive.google.com/file/d/1nUqzdS0WL-asWPyUuSstsknxj53e1G7l/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-28T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261228-A389-2",
+      "mech": "afterimage",
+      "family": "Color afterimage",
+      "structure": {
+        "mech": "afterimage",
+        "subject": "flower",
+        "test": "outline",
+        "frame": "full"
+      },
+      "fingerprint": "5b8c5d02e0d6118a",
+      "solution": "You see a pink, sky flower that is not really there",
+      "observe": "colors that appear on the grey picture",
+      "hook": "Stare at the orange dot. Don't look away.",
+      "reveal": "Your eyes painted the real flower. Nothing on screen changed color.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Stare at the *orange dot*. Don't look away.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Breathe. Eyes on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now! Color it in with your eyes.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Your eyes painted the real flower. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Try it again, then look at a white wall.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.39,
+          "say": "Stare at the *orange dot*. Don't look away.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 3.39,
+          "end": 11.29,
+          "say": "These colors look wrong. That's the point. Just keep staring.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 11.29,
+          "end": 17.92,
+          "say": "Breathe. Eyes on the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 17.92,
+          "end": 24.47,
+          "say": "Almost there. Don't move your eyes.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 24.47,
+          "end": 29.38,
+          "say": "Now! Color it in with your eyes.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 29.38,
+          "end": 34.27,
+          "say": "Your eyes painted the real flower. *Nothing* on screen changed color.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 34.27,
+          "end": 41.65,
+          "say": "Staring tires the color sensors in your eyes. When the colors vanish, the opposite colors take over for a moment.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Try it again, then look at a white wall.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "This flower is grey. So why do you see colors?",
+        "yt_description": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "afterimage",
+          "optical illusion",
+          "color illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Stare at the orange dot until it changes, then tell us what colors you saw. A color afterimage happens when the color sensors in your eyes get tired. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "9aed9e95ff26d431",
+      "sha256": "b3f392b1553e5fb65109f93a3b8e73c78174ce37125cce01fea18cc72b646e5f",
+      "size_mb": 2.9,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.9
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.8
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.5,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.31,
+          "loop_seam_audio_jump": {
+            "abs": 0.0025,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1001001010110010100001101011011010110110110001100111000010100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ePJE2rLpt1dEYSVqLnBqEJstJSHlF0nP",
+      "preview_link": "https://drive.google.com/file/d/1ePJE2rLpt1dEYSVqLnBqEJstJSHlF0nP/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-28T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261228-A389-3",
+      "mech": "stillmotion",
+      "family": "Illusory motion (still image)",
+      "structure": {
+        "mech": "stillmotion",
+        "subtype": "waves",
+        "palette": "red_cyan",
+        "dir": "ccw",
+        "rows": 6
+      },
+      "fingerprint": "775b999f9b799a08",
+      "solution": "It is not moving",
+      "observe": "whether the picture moves",
+      "hook": "Is this picture moving? Yes or no?",
+      "reveal": "It's completely still. The motion was made by your brain.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Is this picture *moving*? Yes or no?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again. Stare at the dot, and the motion stops.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.15,
+          "say": "Is this picture *moving*? Yes or no?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.15,
+          "end": 10.18,
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.18,
+          "end": 18.5,
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 18.5,
+          "end": 25.64,
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 25.64,
+          "end": 28.64,
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "start": 28.64,
+          "end": 32.91,
+          "say": "It's *completely still*. The motion was made by your brain.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 32.91,
+          "end": 41.11,
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.11,
+          "end": 45.0,
+          "say": "Watch again. Stare at the dot, and the motion stops.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Zero animation. Your brain adds the motion",
+        "yt_description": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "moving illusion",
+          "still image",
+          "brain test",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "261f87ab8ac1013e",
+      "sha256": "03250d8e944932b81dcdb83ce8a5a0c7a5a4a66bead1e40b17591cd8084a49e3",
+      "size_mb": 3.7,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261218-82F8-2'] (structure differs)"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.7
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.49,
+          "loop_seam_audio_jump": {
+            "abs": 0.0023,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1011000010010000100110101010001010001010111000100111000110000100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "18rmQTD-1GPwC_utHb9pks2-HfOq07GuN",
+      "preview_link": "https://drive.google.com/file/d/18rmQTD-1GPwC_utHb9pks2-HfOq07GuN/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-28T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-28:B20261228-A389-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
