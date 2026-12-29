@@ -28,3 +28,6 @@
 {"t": "2026-12-29T12:12:48Z", "bkk": "2026-12-29 19:12:48", "event": "post.verify", "clip": "B20261229-E4F5-2", "platform": "youtube", "state": "PUBLISHED"}
 {"t": "2026-12-29T12:12:49Z", "bkk": "2026-12-29 19:12:49", "event": "post.verify", "clip": "B20261229-E4F5-2", "platform": "facebook", "state": "PUBLISHED"}
 {"t": "2026-12-29T12:12:49Z", "bkk": "2026-12-29 19:12:49", "event": "cleanup.clip", "clip": "B20261229-E4F5-2", "deleted": true, "verified_gone": true, "reason": "published on both"}
+{"t": "2026-12-29T12:46:42Z", "bkk": "2026-12-29 19:46:42", "event": "post.verify", "clip": "B20261229-E4F5-3", "platform": "youtube", "state": "PUBLISHED"}
+{"t": "2026-12-29T12:46:43Z", "bkk": "2026-12-29 19:46:43", "event": "post.verify", "clip": "B20261229-E4F5-3", "platform": "facebook", "state": "PUBLISHED"}
+{"t": "2026-12-29T12:46:44Z", "bkk": "2026-12-29 19:46:44", "event": "cleanup.clip", "clip": "B20261229-E4F5-3", "deleted": true, "verified_gone": true, "reason": "published on both"}
