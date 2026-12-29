@@ -1,2 +1,10 @@
 {"t": "2026-12-28T20:31:07Z", "bkk": "2026-12-29 03:31:07", "event": "analytics.done", "rows": 78}
 {"t": "2026-12-29T03:05:23Z", "bkk": "2026-12-29 10:05:23", "event": "accounts.verified", "problems": [], "yt": "live", "fb": "live"}
+{"t": "2026-12-29T04:05:15Z", "bkk": "2026-12-29 11:05:15", "event": "showrunner.plan", "date": "2026-12-29", "batch": "B20261229-E4F5", "order": ["adaptation", "countlogic", "samecolor", "length", "hidden"]}
+{"t": "2026-12-29T04:08:01Z", "bkk": "2026-12-29 11:08:01", "event": "qc.result", "clip": "B20261229-E4F5-1", "attempt": 1, "mech": "adaptation", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-29T04:08:03Z", "bkk": "2026-12-29 11:08:03", "event": "clip.ready", "clip": "B20261229-E4F5-1", "mech": "adaptation", "duration": 45.0, "sha": "d6da7dae6c76", "drive": true}
+{"t": "2026-12-29T04:09:44Z", "bkk": "2026-12-29 11:09:44", "event": "qc.result", "clip": "B20261229-E4F5-2", "attempt": 1, "mech": "countlogic", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-29T04:09:46Z", "bkk": "2026-12-29 11:09:46", "event": "clip.ready", "clip": "B20261229-E4F5-2", "mech": "countlogic", "duration": 45.0, "sha": "3e8d6fd9a742", "drive": true}
+{"t": "2026-12-29T04:11:35Z", "bkk": "2026-12-29 11:11:35", "event": "qc.result", "clip": "B20261229-E4F5-3", "attempt": 1, "mech": "samecolor", "passed": true, "issues": [], "warnings": []}
+{"t": "2026-12-29T04:11:37Z", "bkk": "2026-12-29 11:11:37", "event": "clip.ready", "clip": "B20261229-E4F5-3", "mech": "samecolor", "duration": 45.0, "sha": "c8d9b63e0135", "drive": true}
+{"t": "2026-12-29T04:11:37Z", "bkk": "2026-12-29 11:11:37", "event": "produce.done", "batch": "B20261229-E4F5", "clips": 3, "wanted": 3}

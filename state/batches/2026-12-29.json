@@ -1,0 +1,600 @@
+{
+  "batch_id": "B20261229-E4F5",
+  "date": "2026-12-29",
+  "weekday": 1,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-29T04:11:37Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261229-E4F5-1",
+      "mech": "adaptation",
+      "family": "Motion aftereffect",
+      "structure": {
+        "mech": "adaptation",
+        "pattern": "spiral",
+        "dir": "b",
+        "test": "hand"
+      },
+      "fingerprint": "00338be10707ea21",
+      "solution": "The still picture seems to spin the other way",
+      "observe": "keep eyes on the dot, then look at the still image",
+      "hook": "Lock your eyes on the orange dot in the middle.",
+      "reveal": "Nothing is moving. But it seems to spin the other way.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Lock your eyes on the *orange dot* in the middle.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "say": "Now! Look at your hand.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "say": "Nothing is moving. But it seems to *spin the other way*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.43,
+          "say": "Lock your eyes on the *orange dot* in the middle.",
+          "state": "stare"
+        },
+        {
+          "id": "rules",
+          "start": 3.43,
+          "end": 10.81,
+          "say": "Don't follow the motion. Just the dot.",
+          "state": "stare"
+        },
+        {
+          "id": "hold",
+          "start": 10.81,
+          "end": 18.9,
+          "say": "Stay with it. Your brain is getting used to the movement.",
+          "state": "stare"
+        },
+        {
+          "id": "almost",
+          "start": 18.9,
+          "end": 25.23,
+          "say": "A few more seconds.",
+          "state": "stare"
+        },
+        {
+          "id": "event",
+          "start": 25.23,
+          "end": 30.73,
+          "say": "Now! Look at your hand.",
+          "state": "test"
+        },
+        {
+          "id": "answer",
+          "start": 30.73,
+          "end": 34.72,
+          "say": "Nothing is moving. But it seems to *spin the other way*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 34.72,
+          "end": 41.59,
+          "say": "The cells that detect that motion got tired. When it stops, the opposite direction wins for a moment.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.59,
+          "end": 45.0,
+          "say": "Watch again, and stare a little longer this time.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Stare at the dot, then look at your hand",
+        "yt_description": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "motion aftereffect",
+          "waterfall illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Keep your eyes on the orange dot, then tell us what you saw. This is the motion aftereffect: tired motion detectors make still things seem to move. Not recommended if moving patterns make you feel unwell. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "2d2bc8948b580431",
+      "sha256": "d6da7dae6c76fd1c7299c58e564c5f65db4f6cd07af952cdc0b2acb105d9f687",
+      "size_mb": 7.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 7.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.0
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.65,
+          "loop_seam_audio_jump": {
+            "abs": 0.023,
+            "vs_p99_9_step": 0.11
+          },
+          "image_hash": "1011001011101000111110001110010010101000110100000110000110100100",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ZB2ZebVDa0WQQK_Obd_QQJ_8fT75c6_7",
+      "preview_link": "https://drive.google.com/file/d/1ZB2ZebVDa0WQQK_Obd_QQJ_8fT75c6_7/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-29T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261229-E4F5-2",
+      "mech": "countlogic",
+      "family": "Visual logic / counting",
+      "structure": {
+        "mech": "countlogic",
+        "subtype": "gears",
+        "gears": 4,
+        "layout": "row",
+        "first": "cw"
+      },
+      "fingerprint": "09f546fde378e02b",
+      "solution": "Counterclockwise",
+      "observe": "which way the last gear turns",
+      "hook": "The first gear turns clockwise. Which way does the last one turn?",
+      "reveal": "The last gear turns counterclockwise.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "The first gear turns *clockwise*. Which way does the *last* one turn?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Every gear touches the next one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Follow the chain, one gear at a time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Let's turn them on.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "say": "The last gear turns *counterclockwise*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Touching gears always turn in opposite directions. So they flip, one by one.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again. Did you get it on the first try?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 4.69,
+          "say": "The first gear turns *clockwise*. Which way does the *last* one turn?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 4.69,
+          "end": 12.21,
+          "say": "Every gear touches the next one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 12.21,
+          "end": 20.92,
+          "say": "Follow the chain, one gear at a time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.92,
+          "end": 28.39,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 28.39,
+          "end": 32.89,
+          "say": "Let's turn them on.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "start": 32.89,
+          "end": 35.93,
+          "say": "The last gear turns *counterclockwise*.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.93,
+          "end": 41.45,
+          "say": "Touching gears always turn in opposite directions. So they flip, one by one.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Watch again. Did you get it on the first try?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Gear puzzle: clockwise or not?",
+        "yt_description": "Clockwise or counterclockwise? Comment before the reveal.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "brain teaser",
+          "logic puzzle",
+          "visual puzzle",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Clockwise or counterclockwise? Comment before the reveal. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "0b3d137a5ae24427",
+      "sha256": "3e8d6fd9a74227520b34dd2d332bdb87bf35ee70986c5a17155ba867f54f3097",
+      "size_mb": 3.5,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.5
+          },
+          "loudness": {
+            "integrated_lufs": -14.2,
+            "true_peak_dbfs": -1.3
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.31,
+          "loop_seam_audio_jump": {
+            "abs": 0.0001,
+            "vs_p99_9_step": 0.0
+          },
+          "image_hash": "1001000001110001001001111101100011111000011000010111000010001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1ciTqDZWOFbGxs30E-O7MLCVgPhGeME_g",
+      "preview_link": "https://drive.google.com/file/d/1ciTqDZWOFbGxs30E-O7MLCVgPhGeME_g/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-29T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261229-E4F5-3",
+      "mech": "samecolor",
+      "family": "Brightness / color contrast",
+      "structure": {
+        "mech": "samecolor",
+        "subtype": "stripes",
+        "shape": "diamond",
+        "answer": "equal",
+        "orient": "vertical"
+      },
+      "fingerprint": "eea1364df17e3c2c",
+      "solution": "Same color",
+      "observe": "compare the two patches",
+      "hook": "Look at the grey bars. Are they the same grey?",
+      "reveal": "Same color. Identical pixels.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look at the grey bars. Are they the *same* grey?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No zooming. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "Same color. *Identical* pixels.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain groups each bar with the stripes around it, and that changes how light it looks.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Your eyes will fall for it again.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.43,
+          "say": "Look at the grey bars. Are they the *same* grey?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.43,
+          "end": 11.25,
+          "say": "No zooming. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.25,
+          "end": 20.08,
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.08,
+          "end": 27.71,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 27.71,
+          "end": 30.31,
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 30.31,
+          "end": 32.71,
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 32.71,
+          "end": 35.97,
+          "say": "Same color. *Identical* pixels.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.97,
+          "end": 41.45,
+          "say": "Your brain groups each bar with the stripes around it, and that changes how light it looks.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Replay it. Your eyes will fall for it again.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "These two are the same color. Or are they?",
+        "yt_description": "Are the grey bars the same? Comment before the reveal. Your brain judges color by what is around it.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "color illusion",
+          "brain test",
+          "same color",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Are the grey bars the same? Comment before the reveal. Your brain judges color by what is around it. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "9ff96bdf83ee029c",
+      "sha256": "c8d9b63e0135dd1f5796dc7ac5e818a6e359e56abcb2befb8cad835c2719f754",
+      "size_mb": 2.9,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.9
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.1
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.35,
+          "loop_seam_audio_jump": {
+            "abs": 0.0064,
+            "vs_p99_9_step": 0.03
+          },
+          "image_hash": "1011001011001000100010101010001010001010111000100110000010100000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "14VeQzmMDWSkS6y7-Bw_xL_-l-zXqk6XN",
+      "preview_link": "https://drive.google.com/file/d/14VeQzmMDWSkS6y7-Bw_xL_-l-zXqk6XN/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-29T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-29:B20261229-E4F5-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
