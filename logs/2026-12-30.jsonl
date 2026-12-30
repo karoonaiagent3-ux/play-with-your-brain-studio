@@ -8,3 +8,4 @@
 {"t": "2026-12-30T03:07:11Z", "bkk": "2026-12-30 10:07:11", "event": "qc.result", "clip": "B20261230-38B7-3", "attempt": 1, "mech": "bistable", "passed": true, "issues": [], "warnings": ["hook line was used in the last 60 clips"]}
 {"t": "2026-12-30T03:07:13Z", "bkk": "2026-12-30 10:07:13", "event": "clip.ready", "clip": "B20261230-38B7-3", "mech": "bistable", "duration": 45.0, "sha": "c682fad9762f", "drive": true}
 {"t": "2026-12-30T03:07:13Z", "bkk": "2026-12-30 10:07:13", "event": "produce.done", "batch": "B20261230-38B7", "clips": 3, "wanted": 3}
+{"t": "2026-12-30T04:50:15Z", "bkk": "2026-12-30 11:50:15", "event": "approval.sent", "batch": "B20261230-38B7", "to": "k***@gmail.com", "minutes_after_1100": 50.3, "clips": 3, "real_mail": true}
