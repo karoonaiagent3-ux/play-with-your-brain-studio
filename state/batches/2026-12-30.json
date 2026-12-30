@@ -1,0 +1,601 @@
+{
+  "batch_id": "B20261230-38B7",
+  "date": "2026-12-30",
+  "weekday": 2,
+  "status": "PRODUCED",
+  "produced_at": "2026-12-30T03:07:13Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20261230-38B7-1",
+      "mech": "length",
+      "family": "Perceived length / size",
+      "structure": {
+        "mech": "length",
+        "subtype": "delboeuf",
+        "answer": "equal",
+        "layout": "stacked"
+      },
+      "fingerprint": "decdcee7a2d196d0",
+      "solution": "Same size",
+      "observe": "compare the dots",
+      "hook": "Which dot is bigger? A or B?",
+      "reveal": "They're exactly the same size.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which dot is bigger? A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the rings.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "They're exactly the *same* size.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "A tight ring makes a dot look bigger. A wide ring makes it look smaller.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Now replay it. Can you make your eyes see it right?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.96,
+          "say": "Which dot is bigger? A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 2.96,
+          "end": 11.43,
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.43,
+          "end": 20.78,
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.78,
+          "end": 29.29,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 29.29,
+          "end": 31.69,
+          "say": "Now let's take away the rings.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 31.69,
+          "end": 34.09,
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 34.09,
+          "end": 36.7,
+          "say": "They're exactly the *same* size.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 36.7,
+          "end": 41.39,
+          "say": "A tight ring makes a dot look bigger. A wide ring makes it look smaller.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.39,
+          "end": 45.0,
+          "say": "Now replay it. Can you make your eyes see it right?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which dot is bigger? Your brain may lie to you",
+        "yt_description": "Which dot is bigger? Comment your answer before the reveal. A tight ring makes a dot look bigger. A wide ring makes it look smaller.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "optical illusion",
+          "brain test",
+          "delboeuf",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which dot is bigger? Comment your answer before the reveal. A tight ring makes a dot look bigger. A wide ring makes it look smaller. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "6b0223e4a7665f0a",
+      "sha256": "62ecb3a1c1274877bfa84ce89a9282869646ee0598acd6301b1a0643bb205ade",
+      "size_mb": 3.1,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.1
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.34,
+          "loop_seam_audio_jump": {
+            "abs": 0.0028,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1011000010001010011100011011000011110000011100010110000010010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1vl4aq8GamwO1G5k3VsE22vHW0dQzXPBd",
+      "preview_link": "https://drive.google.com/file/d/1vl4aq8GamwO1G5k3VsE22vHW0dQzXPBd/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2026-12-30T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20261230-38B7-2",
+      "mech": "hidden",
+      "family": "Figure-ground",
+      "structure": {
+        "mech": "hidden",
+        "subtype": "hidden",
+        "symbol": "star",
+        "cue": "density",
+        "texture": "dots"
+      },
+      "fingerprint": "284eab97fd9f84b6",
+      "solution": "The hidden shape is a star",
+      "observe": "find the hidden shape",
+      "hook": "Find the hidden shape. It's right in front of you.",
+      "reveal": "It's a star.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Find the hidden *shape*. It's right in front of you.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "say": "Hint. Look for the area where it's more crowded.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "say": "It's a *star*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.86,
+          "say": "Find the hidden *shape*. It's right in front of you.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.86,
+          "end": 11.94,
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "start": 11.94,
+          "end": 21.23,
+          "say": "Hint. Look for the area where it's more crowded.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 21.23,
+          "end": 28.8,
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 28.8,
+          "end": 33.38,
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "start": 33.38,
+          "end": 35.21,
+          "say": "It's a *star*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 35.21,
+          "end": 41.65,
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Can you find the hidden shape?",
+        "yt_description": "Find the hidden shape and comment it before the reveal. Your brain groups similar or moving pieces into one shape.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "hidden image",
+          "brain test",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Find the hidden shape and comment it before the reveal. Your brain groups similar or moving pieces into one shape. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "611c193fce80d68d",
+      "sha256": "40662ffba7d4481376a31dfa93b9db9993ab69347fdfe8dbbde92f256e3a7b5f",
+      "size_mb": 7.2,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 7.2
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.4
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.5,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.38,
+          "loop_seam_audio_jump": {
+            "abs": 0.0029,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1011001011010000110100001111000011101000111100000111000000010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1Af_g9hUcVtVTDmooR5iKNMV6fbiD5_wC",
+      "preview_link": "https://drive.google.com/file/d/1Af_g9hUcVtVTDmooR5iKNMV6fbiD5_wC/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2026-12-30T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20261230-38B7-3",
+      "mech": "bistable",
+      "family": "Ambiguous motion direction",
+      "structure": {
+        "mech": "bistable",
+        "subtype": "barber",
+        "aperture": "circle",
+        "stripe": "thick"
+      },
+      "fingerprint": "b0dfc13a8e0c3c56",
+      "solution": "The stripes move diagonally; the window shape changes what you see",
+      "observe": "which way the stripes move",
+      "hook": "Which way are the stripes moving?",
+      "reveal": "They were moving diagonally the whole time.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.16,
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.16,
+          "end": 11.64,
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.64,
+          "end": 20.53,
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 20.53,
+          "end": 27.64,
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 27.64,
+          "end": 31.64,
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "start": 31.64,
+          "end": 34.78,
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "start": 34.78,
+          "end": 40.99,
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "start": 40.99,
+          "end": 45.0,
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which way are these stripes moving? Wrong, probably",
+        "yt_description": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "barber pole illusion",
+          "motion illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "5c04fb674b4d1584",
+      "sha256": "c682fad9762f562e13365c7f1d5363f49c49f8d5e07db48a6debb1d9ef8d59b8",
+      "size_mb": 3.0,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "hook line was used in the last 60 clips"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.0
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -0.9
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.26,
+          "loop_seam_audio_jump": {
+            "abs": 0.0175,
+            "vs_p99_9_step": 0.1
+          },
+          "image_hash": "1001000010110000001100110110100000101000011100110110000000001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1KWgDtwRhSNutPXs36tuEHRlNyKi1Jiaz",
+      "preview_link": "https://drive.google.com/file/d/1KWgDtwRhSNutPXs36tuEHRlNyKi1Jiaz/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2026-12-30T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2026-12-30:B20261230-38B7-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
