@@ -9,3 +9,13 @@
 {"t": "2026-12-30T03:07:13Z", "bkk": "2026-12-30 10:07:13", "event": "clip.ready", "clip": "B20261230-38B7-3", "mech": "bistable", "duration": 45.0, "sha": "c682fad9762f", "drive": true}
 {"t": "2026-12-30T03:07:13Z", "bkk": "2026-12-30 10:07:13", "event": "produce.done", "batch": "B20261230-38B7", "clips": 3, "wanted": 3}
 {"t": "2026-12-30T04:50:15Z", "bkk": "2026-12-30 11:50:15", "event": "approval.sent", "batch": "B20261230-38B7", "to": "k***@gmail.com", "minutes_after_1100": 50.3, "clips": 3, "real_mail": true}
+{"t": "2026-12-30T11:12:07Z", "bkk": "2026-12-30 18:12:07", "event": "reply.applied", "batch": "B20261230-38B7", "msg": "1a2c6a2df1bc1272", "changes": ["clip 1: APPROVED", "clip 2: APPROVED", "clip 3: APPROVED"], "auth": "provider-verified (DKIM/DMARC)"}
+{"t": "2026-12-30T11:12:09Z", "bkk": "2026-12-30 18:12:09", "event": "youtube.session", "clip": "B20261230-38B7-2", "idem": "2026-12-30:B20261230-38B7-2:youtube"}
+{"t": "2026-12-30T11:12:10Z", "bkk": "2026-12-30 18:12:10", "event": "post.scheduled", "clip": "B20261230-38B7-2", "platform": "youtube", "slot_bkk": "18:55", "remote": "GmjzApMU5ck", "mode": "live"}
+{"t": "2026-12-30T11:12:11Z", "bkk": "2026-12-30 18:12:11", "event": "facebook.session", "clip": "B20261230-38B7-2", "idem": "2026-12-30:B20261230-38B7-2:facebook"}
+{"t": "2026-12-30T11:12:17Z", "bkk": "2026-12-30 18:12:17", "event": "post.scheduled", "clip": "B20261230-38B7-2", "platform": "facebook", "slot_bkk": "18:55", "remote": "2202014137075580", "mode": "live"}
+{"t": "2026-12-30T11:12:19Z", "bkk": "2026-12-30 18:12:19", "event": "youtube.session", "clip": "B20261230-38B7-3", "idem": "2026-12-30:B20261230-38B7-3:youtube"}
+{"t": "2026-12-30T11:12:19Z", "bkk": "2026-12-30 18:12:19", "event": "post.scheduled", "clip": "B20261230-38B7-3", "platform": "youtube", "slot_bkk": "19:19", "remote": "rYqS8aOF7QE", "mode": "live"}
+{"t": "2026-12-30T11:12:20Z", "bkk": "2026-12-30 18:12:20", "event": "facebook.session", "clip": "B20261230-38B7-3", "idem": "2026-12-30:B20261230-38B7-3:facebook"}
+{"t": "2026-12-30T11:12:26Z", "bkk": "2026-12-30 18:12:26", "event": "post.scheduled", "clip": "B20261230-38B7-3", "platform": "facebook", "slot_bkk": "19:19", "remote": "1566855165317550", "mode": "live"}
+{"t": "2026-12-30T11:12:27Z", "bkk": "2026-12-30 18:12:27", "event": "alert.sent", "batch": "B20261230-38B7", "subject": "มีบางรอบไม่ได้โพสต์"}
