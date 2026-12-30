@@ -22,3 +22,6 @@
 {"t": "2026-12-30T12:09:01Z", "bkk": "2026-12-30 19:09:01", "event": "post.verify", "clip": "B20261230-38B7-2", "platform": "youtube", "state": "PUBLISHED"}
 {"t": "2026-12-30T12:09:02Z", "bkk": "2026-12-30 19:09:02", "event": "post.verify", "clip": "B20261230-38B7-2", "platform": "facebook", "state": "PUBLISHED"}
 {"t": "2026-12-30T12:09:03Z", "bkk": "2026-12-30 19:09:03", "event": "cleanup.clip", "clip": "B20261230-38B7-2", "deleted": true, "verified_gone": true, "reason": "published on both"}
+{"t": "2026-12-30T12:43:46Z", "bkk": "2026-12-30 19:43:46", "event": "post.verify", "clip": "B20261230-38B7-3", "platform": "youtube", "state": "PUBLISHED"}
+{"t": "2026-12-30T12:43:46Z", "bkk": "2026-12-30 19:43:46", "event": "post.verify", "clip": "B20261230-38B7-3", "platform": "facebook", "state": "PUBLISHED"}
+{"t": "2026-12-30T12:43:47Z", "bkk": "2026-12-30 19:43:47", "event": "cleanup.clip", "clip": "B20261230-38B7-3", "deleted": true, "verified_gone": true, "reason": "published on both"}
