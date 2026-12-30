@@ -19,3 +19,6 @@
 {"t": "2026-12-30T11:12:20Z", "bkk": "2026-12-30 18:12:20", "event": "facebook.session", "clip": "B20261230-38B7-3", "idem": "2026-12-30:B20261230-38B7-3:facebook"}
 {"t": "2026-12-30T11:12:26Z", "bkk": "2026-12-30 18:12:26", "event": "post.scheduled", "clip": "B20261230-38B7-3", "platform": "facebook", "slot_bkk": "19:19", "remote": "1566855165317550", "mode": "live"}
 {"t": "2026-12-30T11:12:27Z", "bkk": "2026-12-30 18:12:27", "event": "alert.sent", "batch": "B20261230-38B7", "subject": "มีบางรอบไม่ได้โพสต์"}
+{"t": "2026-12-30T12:09:01Z", "bkk": "2026-12-30 19:09:01", "event": "post.verify", "clip": "B20261230-38B7-2", "platform": "youtube", "state": "PUBLISHED"}
+{"t": "2026-12-30T12:09:02Z", "bkk": "2026-12-30 19:09:02", "event": "post.verify", "clip": "B20261230-38B7-2", "platform": "facebook", "state": "PUBLISHED"}
+{"t": "2026-12-30T12:09:03Z", "bkk": "2026-12-30 19:09:03", "event": "cleanup.clip", "clip": "B20261230-38B7-2", "deleted": true, "verified_gone": true, "reason": "published on both"}
