@@ -2,7 +2,7 @@
   "batch_id": "B20270101-2749",
   "date": "2027-01-01",
   "weekday": 4,
-  "status": "DECIDED",
+  "status": "CLOSED",
   "produced_at": "2027-01-01T02:58:11Z",
   "dry_run": false,
   "clips": [
@@ -613,33 +613,39 @@
         }
       },
       "drive_file_id": "1SDOO4i-g23FwOtb-yAEj_9KuOWZn8BuX",
-      "preview_link": "https://drive.google.com/file/d/1SDOO4i-g23FwOtb-yAEj_9KuOWZn8BuX/view?usp=drivesdk",
+      "preview_link": null,
       "slot_local": "19:19",
       "slot_utc": "2027-01-01T12:19:00Z",
       "approval": "APPROVED",
       "platforms": {
         "youtube": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2027-01-01:B20270101-2749-3:youtube",
           "upload_session": "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&upload_id=AEM5jnEsgFdsl961TrbXCuhegN9wmtC64W6bjPmGNkOOoaIDfLNywbffh9j_N0UdWiVSqHPpsUFr2MX6Uv0R92cSkDJK6-N664qR6P6TlhwSLZw",
           "remote_id": "hdQ3XIt0IQE",
           "scheduled_for": "2027-01-01T12:19:00Z",
           "url": "https://youtube.com/shorts/hdQ3XIt0IQE",
-          "uploaded_at": "2027-01-01T10:20:46Z"
+          "uploaded_at": "2027-01-01T10:20:46Z",
+          "published_at": "2027-01-01T12:19:21Z",
+          "file": "CLEANED"
         },
         "facebook": {
-          "state": "SCHEDULED",
+          "state": "PUBLISHED",
           "attempts": 1,
           "idem_key": "2027-01-01:B20270101-2749-3:facebook",
           "remote_id": "29705994199009914",
           "scheduled_for": "2027-01-01T12:19:00Z",
-          "uploaded_at": "2027-01-01T10:20:57Z"
+          "uploaded_at": "2027-01-01T10:20:57Z",
+          "url": "/reel/29705994199009914/",
+          "published_at": "2027-01-01T12:19:01+0000",
+          "file": "CLEANED"
         }
       },
       "approved_sha256": "e5ebda5a1d2866e8977d94a128597571604edc665ae1c99ce610bf38d3bbaac8",
       "approved_meta": "de47a62156aa897b",
-      "approval_msg": "1a2d0c2854b89210"
+      "approval_msg": "1a2d0c2854b89210",
+      "cleaned_at": "2027-01-01T12:43:23Z"
     }
   ],
   "decisions": [
