@@ -1,0 +1,603 @@
+{
+  "batch_id": "B20270101-2749",
+  "date": "2027-01-01",
+  "weekday": 4,
+  "status": "PRODUCED",
+  "produced_at": "2027-01-01T02:58:11Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20270101-2749-1",
+      "mech": "countlogic",
+      "family": "Visual logic / counting",
+      "structure": {
+        "mech": "countlogic",
+        "subtype": "triangles",
+        "base": 3,
+        "cross": 0
+      },
+      "fingerprint": "923ce5f55b527dbb",
+      "solution": "3 triangles",
+      "observe": "count the triangles",
+      "hook": "Count the triangles. Take your time.",
+      "reveal": "There are 3 triangles.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Count the triangles. Take your time.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Triangles can overlap. Big ones count.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Check the thin ones and the big outer one.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "say": "There are *3* triangles.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Count by size: one slice, two slices, and so on. Every strip repeats the pattern.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.13,
+          "say": "Count the triangles. Take your time.",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.13,
+          "end": 11.67,
+          "say": "Triangles can overlap. Big ones count.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.67,
+          "end": 20.79,
+          "say": "Check the thin ones and the big outer one.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 20.79,
+          "end": 28.49,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 28.49,
+          "end": 32.99,
+          "say": "Let's count them by size.",
+          "state": "reveal"
+        },
+        {
+          "id": "answer",
+          "start": 32.99,
+          "end": 35.43,
+          "say": "There are *3* triangles.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.43,
+          "end": 41.45,
+          "say": "Count by size: one slice, two slices, and so on. Every strip repeats the pattern.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Try it on a friend. What number do they say?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Only sharp eyes count every triangle",
+        "yt_description": "How many triangles? Comment your number before the reveal.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "brain teaser",
+          "logic puzzle",
+          "visual puzzle",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "How many triangles? Comment your number before the reveal. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "bde746480590f1cc",
+      "sha256": "1b54b7a9e82e56abc25085617cd29bcd43895adaf0c8c243c89f87309f3f243b",
+      "size_mb": 3.0,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261226-56DF-2'] (structure differs)",
+          "hook line was used in the last 60 clips"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 3.0
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.3,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.31,
+          "loop_seam_audio_jump": {
+            "abs": 0.0142,
+            "vs_p99_9_step": 0.08
+          },
+          "image_hash": "1001000011110000001100011111000011010100110100000110000110010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1s5ZmLqZZWA_S4OWpkdqAWsHGbuB-PFI2",
+      "preview_link": "https://drive.google.com/file/d/1s5ZmLqZZWA_S4OWpkdqAWsHGbuB-PFI2/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2027-01-01T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20270101-2749-2",
+      "mech": "samecolor",
+      "family": "Brightness / color contrast",
+      "structure": {
+        "mech": "samecolor",
+        "subtype": "surround",
+        "shape": "square",
+        "answer": "equal",
+        "palette": "blue_green"
+      },
+      "fingerprint": "30179569654adfe5",
+      "solution": "Same color",
+      "observe": "compare the two patches",
+      "hook": "Same color, or different? A or B?",
+      "reveal": "Same color. Identical pixels.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Same color, or different? A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No zooming. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "Same color. *Identical* pixels.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Colors next to each other push each other apart, so the same color looks different on each background.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Your eyes will fall for it again.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.23,
+          "say": "Same color, or different? A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.23,
+          "end": 10.91,
+          "say": "No zooming. Just trust your eyes.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.91,
+          "end": 19.6,
+          "say": "Look at the middle of each one. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 19.6,
+          "end": 27.1,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 27.1,
+          "end": 29.7,
+          "say": "Now let's take away the background.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 29.7,
+          "end": 32.1,
+          "say": "And put them side by side.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 32.1,
+          "end": 35.35,
+          "say": "Same color. *Identical* pixels.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.35,
+          "end": 41.45,
+          "say": "Colors next to each other push each other apart, so the same color looks different on each background.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.45,
+          "end": 45.0,
+          "say": "Replay it. Your eyes will fall for it again.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Same color or not? Your eyes will argue with you",
+        "yt_description": "Same color or different? Comment before the reveal. Your brain judges color by what is around it.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "color illusion",
+          "brain test",
+          "same color",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Same color or different? Comment before the reveal. Your brain judges color by what is around it. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "ebcbbea49db87f2a",
+      "sha256": "5318eb0321f01f3234ab66a470fc17099a0fb18ebe9aa7f0a19e36eb17347641",
+      "size_mb": 2.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.1
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.4,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.32,
+          "loop_seam_audio_jump": {
+            "abs": 0.0237,
+            "vs_p99_9_step": 0.12
+          },
+          "image_hash": "1011000010010000100110101101101011011010111110100110000110101000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1HZllJ4kN7NB4KT7YlWO9psc6EHeEzs1O",
+      "preview_link": "https://drive.google.com/file/d/1HZllJ4kN7NB4KT7YlWO9psc6EHeEzs1O/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2027-01-01T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20270101-2749-3",
+      "mech": "hidden",
+      "family": "Figure-ground",
+      "structure": {
+        "mech": "hidden",
+        "subtype": "hidden",
+        "symbol": "M",
+        "cue": "shade",
+        "texture": "dots"
+      },
+      "fingerprint": "9e08865277d29992",
+      "solution": "The hidden letter is M",
+      "observe": "find the hidden letter",
+      "hook": "There's a hidden letter in here. Can you find it?",
+      "reveal": "It's the letter M.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "There's a hidden *letter* in here. Can you find it?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "say": "Hint. Look for a slightly different shade.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "say": "It's the letter *M*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.71,
+          "say": "There's a hidden *letter* in here. Can you find it?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.71,
+          "end": 11.87,
+          "say": "Don't zoom in. Just look.",
+          "state": "show"
+        },
+        {
+          "id": "hint",
+          "start": 11.87,
+          "end": 20.9,
+          "say": "Hint. Look for a slightly different shade.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 20.9,
+          "end": 28.56,
+          "say": "Got it? Comment before the reveal.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 28.56,
+          "end": 33.14,
+          "say": "Now watch. Only the hidden part will move.",
+          "state": "jiggle"
+        },
+        {
+          "id": "answer",
+          "start": 33.14,
+          "end": 35.21,
+          "say": "It's the letter *M*.",
+          "state": "reveal"
+        },
+        {
+          "id": "explain",
+          "start": 35.21,
+          "end": 41.65,
+          "say": "Your brain groups things that look alike, or move together. That's how a shape pops out from the background.",
+          "state": "reveal"
+        },
+        {
+          "id": "replay",
+          "start": 41.65,
+          "end": 45.0,
+          "say": "Replay it. Now you can't unsee it.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "There's a letter hiding here. Spot it?",
+        "yt_description": "Find the hidden letter and comment it before the reveal. Your brain groups similar or moving pieces into one shape.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "hidden image",
+          "brain test",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Find the hidden letter and comment it before the reveal. Your brain groups similar or moving pieces into one shape. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "de47a62156aa897b",
+      "sha256": "e5ebda5a1d2866e8977d94a128597571604edc665ae1c99ce610bf38d3bbaac8",
+      "size_mb": 8.7,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 8.7
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.42,
+          "loop_seam_audio_jump": {
+            "abs": 0.0181,
+            "vs_p99_9_step": 0.09
+          },
+          "image_hash": "1011000011010000111010001110100011010100111100000110000000010000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1SDOO4i-g23FwOtb-yAEj_9KuOWZn8BuX",
+      "preview_link": "https://drive.google.com/file/d/1SDOO4i-g23FwOtb-yAEj_9KuOWZn8BuX/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2027-01-01T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-01:B20270101-2749-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
