@@ -2,7 +2,7 @@
   "batch_id": "B20261230-38B7",
   "date": "2026-12-30",
   "weekday": 2,
-  "status": "DECIDED",
+  "status": "CLOSED",
   "produced_at": "2026-12-30T03:07:13Z",
   "dry_run": false,
   "clips": [
@@ -192,7 +192,7 @@
         }
       },
       "drive_file_id": "1vl4aq8GamwO1G5k3VsE22vHW0dQzXPBd",
-      "preview_link": "https://drive.google.com/file/d/1vl4aq8GamwO1G5k3VsE22vHW0dQzXPBd/view?usp=drivesdk",
+      "preview_link": null,
       "slot_local": "18:30",
       "slot_utc": "2026-12-30T11:30:00Z",
       "approval": "APPROVED",
@@ -212,7 +212,8 @@
       },
       "approved_sha256": "62ecb3a1c1274877bfa84ce89a9282869646ee0598acd6301b1a0643bb205ade",
       "approved_meta": "6b0223e4a7665f0a",
-      "approval_msg": "1a2c6a2df1bc1272"
+      "approval_msg": "1a2c6a2df1bc1272",
+      "cleaned_at": "2027-01-01T12:08:15Z"
     },
     {
       "n": 2,
