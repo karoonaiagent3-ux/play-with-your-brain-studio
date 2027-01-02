@@ -2,7 +2,7 @@
   "batch_id": "B20270102-1259",
   "date": "2027-01-02",
   "weekday": 5,
-  "status": "PRODUCED",
+  "status": "EMAIL_SENT",
   "produced_at": "2027-01-02T02:59:29Z",
   "dry_run": false,
   "clips": [
@@ -599,5 +599,17 @@
   ],
   "decisions": [],
   "processed_msgs": [],
-  "alerts": []
+  "alerts": [],
+  "email": {
+    "id": "1a2d4b333e01faec",
+    "thread_id": "1a2d4b333e01faec",
+    "rfc_message_id": "<CAOhhn9CbH-hNE_aHGPNwL+ANHtnHweaMka3sciOoN+3XbrVF0g@mail.gmail.com>",
+    "batch_id": "B20270102-1259",
+    "sent_at": "2027-01-02T04:40:43Z",
+    "sent_ms": 1798864843730,
+    "sent_bkk": "11:40:43",
+    "bot_ids": [
+      "1a2d4b333e01faec"
+    ]
+  }
 }
