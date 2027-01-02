@@ -1,2 +1,10 @@
 {"t": "2027-01-01T20:30:35Z", "bkk": "2027-01-02 03:30:35", "event": "analytics.done", "rows": 100}
 {"t": "2027-01-02T01:53:34Z", "bkk": "2027-01-02 08:53:34", "event": "accounts.verified", "problems": [], "yt": "live", "fb": "live"}
+{"t": "2027-01-02T02:51:05Z", "bkk": "2027-01-02 09:51:05", "event": "showrunner.plan", "date": "2027-01-02", "batch": "B20270102-1259", "order": ["length", "bistable", "stillmotion", "afterimage", "adaptation"]}
+{"t": "2027-01-02T02:53:34Z", "bkk": "2027-01-02 09:53:34", "event": "qc.result", "clip": "B20270102-1259-1", "attempt": 1, "mech": "length", "passed": true, "issues": [], "warnings": ["looks visually close to ['B20261224-34F4-2'] (structure differs)"]}
+{"t": "2027-01-02T02:53:36Z", "bkk": "2027-01-02 09:53:36", "event": "clip.ready", "clip": "B20270102-1259-1", "mech": "length", "duration": 45.0, "sha": "60c188de2640", "drive": true}
+{"t": "2027-01-02T02:57:27Z", "bkk": "2027-01-02 09:57:27", "event": "qc.result", "clip": "B20270102-1259-2", "attempt": 1, "mech": "bistable", "passed": true, "issues": [], "warnings": ["hook line was used in the last 60 clips"]}
+{"t": "2027-01-02T02:57:29Z", "bkk": "2027-01-02 09:57:29", "event": "clip.ready", "clip": "B20270102-1259-2", "mech": "bistable", "duration": 45.0, "sha": "183617eb5c3a", "drive": true}
+{"t": "2027-01-02T02:59:28Z", "bkk": "2027-01-02 09:59:28", "event": "qc.result", "clip": "B20270102-1259-3", "attempt": 1, "mech": "stillmotion", "passed": true, "issues": [], "warnings": []}
+{"t": "2027-01-02T02:59:29Z", "bkk": "2027-01-02 09:59:29", "event": "clip.ready", "clip": "B20270102-1259-3", "mech": "stillmotion", "duration": 45.0, "sha": "b2ac729c55d7", "drive": true}
+{"t": "2027-01-02T02:59:29Z", "bkk": "2027-01-02 09:59:29", "event": "produce.done", "batch": "B20270102-1259", "clips": 3, "wanted": 3}

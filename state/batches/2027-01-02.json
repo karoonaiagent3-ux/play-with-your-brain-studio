@@ -1,0 +1,603 @@
+{
+  "batch_id": "B20270102-1259",
+  "date": "2027-01-02",
+  "weekday": 5,
+  "status": "PRODUCED",
+  "produced_at": "2027-01-02T02:59:29Z",
+  "dry_run": false,
+  "clips": [
+    {
+      "n": 1,
+      "clip_id": "B20270102-1259-1",
+      "mech": "length",
+      "family": "Perceived length / size",
+      "structure": {
+        "mech": "length",
+        "subtype": "jastrow",
+        "answer": "against",
+        "layout": "stacked"
+      },
+      "fingerprint": "3de5624410202327",
+      "solution": "A is bigger",
+      "observe": "compare the shapes",
+      "hook": "Pick the bigger shape. A or B?",
+      "reveal": "A is actually bigger. Not B.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Pick the bigger shape. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's take away the stacking.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "say": "*A* is actually bigger. Not B.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your brain compares the short edge of one shape with the long edge of the other.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.87,
+          "say": "Pick the bigger shape. A or B?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 2.87,
+          "end": 10.92,
+          "say": "No measuring. Go with your gut.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 10.92,
+          "end": 19.84,
+          "say": "Look at the edges. Take your time.",
+          "state": "lock"
+        },
+        {
+          "id": "lock",
+          "start": 19.84,
+          "end": 27.93,
+          "say": "Got your answer? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 27.93,
+          "end": 30.34,
+          "say": "Now let's take away the stacking.",
+          "state": "fade"
+        },
+        {
+          "id": "align",
+          "start": 30.34,
+          "end": 32.74,
+          "say": "And line them up.",
+          "state": "align"
+        },
+        {
+          "id": "answer",
+          "start": 32.74,
+          "end": 35.8,
+          "say": "*A* is actually bigger. Not B.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 35.8,
+          "end": 40.72,
+          "say": "Your brain compares the short edge of one shape with the long edge of the other.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 40.72,
+          "end": 45.0,
+          "say": "Watch again, and look only at the ends. Does it still fool you?",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Trust your eyes? Pick the bigger shape",
+        "yt_description": "Which shape is bigger? Comment your answer before the reveal. Your brain compares the short edge of one shape with the long edge of the other.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "optical illusion",
+          "brain test",
+          "jastrow",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Which shape is bigger? Comment your answer before the reveal. Your brain compares the short edge of one shape with the long edge of the other. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "66df4e50c8f78f12",
+      "sha256": "60c188de264077846a20027f3e3b5286f3958cfab797ae0541dcf9fb66b9c503",
+      "size_mb": 2.9,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "looks visually close to ['B20261224-34F4-2'] (structure differs)"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 2.9
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.6
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.18,
+          "loop_seam_audio_jump": {
+            "abs": 0.006,
+            "vs_p99_9_step": 0.03
+          },
+          "image_hash": "1011000010110000011100010110100111101000010100010110000010001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "19vM8okllH_xTk8_ZeGG0OD3x3yTdxU2w",
+      "preview_link": "https://drive.google.com/file/d/19vM8okllH_xTk8_ZeGG0OD3x3yTdxU2w/view?usp=drivesdk",
+      "slot_local": "18:30",
+      "slot_utc": "2027-01-02T11:30:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-1:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-1:facebook"
+        }
+      }
+    },
+    {
+      "n": 2,
+      "clip_id": "B20270102-1259-2",
+      "mech": "bistable",
+      "family": "Ambiguous motion direction",
+      "structure": {
+        "mech": "bistable",
+        "subtype": "barber",
+        "aperture": "wide",
+        "stripe": "thick"
+      },
+      "fingerprint": "9f4b49ec44d073f2",
+      "solution": "The stripes move diagonally; the window shape changes what you see",
+      "observe": "which way the stripes move",
+      "hook": "Which way are the stripes moving?",
+      "reveal": "They were moving diagonally the whole time.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 3.16,
+          "say": "Which way are the stripes moving?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 3.16,
+          "end": 11.64,
+          "say": "Up, down, left, right? Pick one.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 11.64,
+          "end": 20.53,
+          "say": "Look at the middle, not the edges.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 20.53,
+          "end": 27.64,
+          "say": "Lock in your answer.",
+          "state": "show"
+        },
+        {
+          "id": "event",
+          "start": 27.64,
+          "end": 31.64,
+          "say": "Now I'll open the window.",
+          "state": "open"
+        },
+        {
+          "id": "answer",
+          "start": 31.64,
+          "end": 34.78,
+          "say": "They were moving *diagonally* the whole time.",
+          "state": "opened"
+        },
+        {
+          "id": "explain",
+          "start": 34.78,
+          "end": 40.99,
+          "say": "Inside a window, your brain can't see the stripe ends, so it guesses the motion from the window's shape.",
+          "state": "opened"
+        },
+        {
+          "id": "replay",
+          "start": 40.99,
+          "end": 45.0,
+          "say": "Replay it and watch the stripes change direction in your head.",
+          "state": "close"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Which way are these stripes moving? Wrong, probably",
+        "yt_description": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "barber pole illusion",
+          "motion illusion",
+          "optical illusion",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Up, down or sideways? Comment before the window opens. This is the barber-pole illusion. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "5c04fb674b4d1584",
+      "sha256": "183617eb5c3a8019b8720655ba1507d9528e0b60d24d2f30c6039d68aede6ad3",
+      "size_mb": 4.4,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [
+          "hook line was used in the last 60 clips"
+        ],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 4.4
+          },
+          "loudness": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -0.9
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.8,
+          "loop_seam_audio_jump": {
+            "abs": 0.0093,
+            "vs_p99_9_step": 0.05
+          },
+          "image_hash": "1001000010110000001100111101010011000100011000111110000000001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "13LKOnj6o9FKjb8O56iZbCweHJjzaYaJp",
+      "preview_link": "https://drive.google.com/file/d/13LKOnj6o9FKjb8O56iZbCweHJjzaYaJp/view?usp=drivesdk",
+      "slot_local": "18:55",
+      "slot_utc": "2027-01-02T11:55:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-2:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-2:facebook"
+        }
+      }
+    },
+    {
+      "n": 3,
+      "clip_id": "B20270102-1259-3",
+      "mech": "stillmotion",
+      "family": "Illusory motion (still image)",
+      "structure": {
+        "mech": "stillmotion",
+        "subtype": "discs",
+        "palette": "pink_green",
+        "dir": "ccw",
+        "grid": "2x3"
+      },
+      "fingerprint": "c79927dc183ef8a1",
+      "solution": "It is not moving",
+      "observe": "whether the picture moves",
+      "hook": "Look at the wheels. Are they turning?",
+      "reveal": "It never moved. Not one pixel. Every frame is the same picture.",
+      "script": [
+        {
+          "id": "hook",
+          "say": "Look at the wheels. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "say": "It never moved. *Not one pixel.* Every frame is the same picture.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "hook",
+          "start": 0.0,
+          "end": 2.98,
+          "say": "Look at the wheels. Are they *turning*?",
+          "state": "show"
+        },
+        {
+          "id": "rules",
+          "start": 2.98,
+          "end": 9.78,
+          "say": "Let your eyes wander around the picture.",
+          "state": "show"
+        },
+        {
+          "id": "think",
+          "start": 9.78,
+          "end": 17.88,
+          "say": "Now stare at the center dot. Hold your eyes still.",
+          "state": "show"
+        },
+        {
+          "id": "lock",
+          "start": 17.88,
+          "end": 24.79,
+          "say": "Moving, or not moving? Lock it in.",
+          "state": "lock"
+        },
+        {
+          "id": "event",
+          "start": 24.79,
+          "end": 27.79,
+          "say": "Now let's drain the contrast.",
+          "state": "fade"
+        },
+        {
+          "id": "answer",
+          "start": 27.79,
+          "end": 32.84,
+          "say": "It never moved. *Not one pixel.* Every frame is the same picture.",
+          "state": "answer"
+        },
+        {
+          "id": "explain",
+          "start": 32.84,
+          "end": 41.05,
+          "say": "Your eyes read dark and light edges at slightly different speeds. Each tiny eye movement turns that delay into motion.",
+          "state": "answer"
+        },
+        {
+          "id": "replay",
+          "start": 41.05,
+          "end": 45.0,
+          "say": "Replay it. Look around, and it starts moving again.",
+          "state": "replay"
+        }
+      ],
+      "duration": 45.0,
+      "voice": "af_heart",
+      "meta": {
+        "yt_title": "Stare at the dot. The motion stops",
+        "yt_description": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges.\n\nCan you trust your eyes? New brain puzzles every day on Play With Your Brain.\nVoiceover: text-to-speech. Graphics and music: original, made for this channel.\nNote: contains steady moving patterns. Look away if it makes you uncomfortable.\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #shorts",
+        "yt_tags": [
+          "moving illusion",
+          "still image",
+          "brain test",
+          "optical illusion",
+          "brain games"
+        ],
+        "fb_caption": "Is it moving? Comment yes or no before the reveal. This is a still image: your brain creates the motion from dark and light edges. Can you trust your eyes?\n\n#opticalillusion #illusion #braintest #eyetest #puzzle #reels"
+      },
+      "meta_version": "7f82c6a81af7fb94",
+      "sha256": "b2ac729c55d77a4ecc638625ada5fae1917a0b2ba8c83633d4ddc4ed42ddaf94",
+      "size_mb": 6.8,
+      "qc": {
+        "pass": true,
+        "issues": [],
+        "warnings": [],
+        "checks": {
+          "format": {
+            "w": 1080,
+            "h": 1920,
+            "fps": 30.0,
+            "vcodec": "h264",
+            "acodec": "aac",
+            "ar": "48000",
+            "duration": 45.0,
+            "size_mb": 6.8
+          },
+          "loudness": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.4
+          },
+          "clipping_ratio": 0.0,
+          "voice_over_music_db": 18.2,
+          "max_flashes_per_sec": 0,
+          "loop_seam_video_diff": 0.44,
+          "loop_seam_audio_jump": {
+            "abs": 0.0025,
+            "vs_p99_9_step": 0.01
+          },
+          "image_hash": "1011000010110010101010101010101010101010101010100111000110001000",
+          "rights": {
+            "voice": "Kokoro-82M TTS (Apache-2.0 model weights, commercial use allowed) - hexgrad/Kokoro-82M; kokoro-onnx (MIT)",
+            "font": "Inter (SIL Open Font License 1.1) - assets/fonts/Inter-LICENSE.txt",
+            "music_sfx": "Procedurally synthesised in pwyb/audio.py (original, no samples)",
+            "graphics": "Procedurally drawn in pwyb/mechanisms (original code)",
+            "logo": "Owner-approved brand file Play_With_Your_Brain_Arcade_Neon_Profile.png"
+          },
+          "ai_review": {
+            "skipped": "no GEMINI_API_KEY configured; rule-based QC only"
+          }
+        }
+      },
+      "drive_file_id": "1G98InWyeGOSS35bylZLq1fH81ojZyNHA",
+      "preview_link": "https://drive.google.com/file/d/1G98InWyeGOSS35bylZLq1fH81ojZyNHA/view?usp=drivesdk",
+      "slot_local": "19:19",
+      "slot_utc": "2027-01-02T12:19:00Z",
+      "approval": "PENDING",
+      "platforms": {
+        "youtube": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-3:youtube"
+        },
+        "facebook": {
+          "state": "PENDING",
+          "attempts": 0,
+          "idem_key": "2027-01-02:B20270102-1259-3:facebook"
+        }
+      }
+    }
+  ],
+  "decisions": [],
+  "processed_msgs": [],
+  "alerts": []
+}
